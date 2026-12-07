@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/logos/studio.png' | relative_url }}">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logos/studio.png' | relative_url }}" alt=""><span>Coriom Studio</span></a>
+  <nav>
+    {% if page.lang == 'fr' %}<a href="{{ '/' | relative_url }}">Tous les guides</a>{% else %}<a href="{{ '/' | relative_url }}">All guides</a>{% endif %}
+    {% if page.alternate %}<a href="{{ page.alternate | relative_url }}">{% if page.lang == 'fr' %}English{% else %}Français{% endif %}</a>{% endif %}
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="site-footer">
+  <p lang="en">Coriom Studio add-ons are not official Minecraft products; they are not approved by or associated with Mojang or Microsoft.</p>
+  <p lang="fr">Les add-ons de Coriom Studio ne sont pas des produits officiels de Minecraft ; ils ne sont ni approuvés par Mojang ou Microsoft, ni associés à eux.</p>
+</footer>
+</body>
+</html>
