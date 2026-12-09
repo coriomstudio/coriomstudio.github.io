@@ -10,7 +10,7 @@ alternate: /fr/pining-for-christmas/
 > The Christmas add-on by Coriom Studio, known in French as *Noël, ça sent le sapin*.
 > Everything it contains, how to get it in survival and how to use it: the season and the snow, trees, the Advent Calendar, gifts, Santa, creatures, companions, the two bosses, items and every recipe.
 
-**Version covered**: 1.20.0 — guide updated on December 7, 2026
+**Version covered**: 1.20.0 — guide updated on December 9, 2026
 
 ---
 
@@ -718,7 +718,7 @@ N = snow block · L = white wool
 
 **For operators** (no cheats needed):
 - `/coriom_christmas:server_messages chat|screen|both`: the server's default message display.
-- `/coriom_christmas:date`: shows the calendar date. With a date (`YYYY-MM-DD`), freezes it for testing; `nightly` moves it forward one day each night; `real` goes back to the real date; `utc-5` (or another offset) sets the calendar's time zone; `server` goes back to the server's clock.
+- `/coriom_christmas:date`: shows the calendar date. With a date (`YYYY-MM-DD`), freezes it for testing; `nightly` moves it forward one day each night; `real` goes back to the real date; `utc-5` (or another offset) sets the calendar's time zone; `server` goes back to the server's clock, which is UTC.
 - `/coriom_christmas:meteo neige|tempete|stop`: starts a snowfall (`neige`) or a storm (`tempete`), or stops it.
 - `/coriom_christmas:gourmand`: brings Nibbles right away, for 5 minutes.
 - `/coriom_christmas:fouettard`: brings Père Fouettard right away, without a letter.
