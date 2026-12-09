@@ -10,7 +10,7 @@ alternate: /en/pining-for-christmas/
 > L'add-on de Noël de Coriom Studio, publié en anglais sous le nom *Pining for Christmas*.
 > Tout ce qu'il contient, comment l'obtenir en survie et comment s'en servir : la saison et la neige, les sapins, le calendrier de l'Avent, les cadeaux, le Père Noël, les créatures, les compagnons, les deux boss, les objets et toutes les recettes.
 
-**Version décrite** : 1.20.0 — guide mis à jour le 7 décembre 2026
+**Version décrite** : 1.20.0 — guide mis à jour le 9 décembre 2026
 
 ---
 
@@ -718,7 +718,7 @@ N = bloc de neige · L = laine blanche
 
 **Pour les opérateurs** (sans activer les triches) :
 - `/coriom_christmas:server_messages chat|screen|both` : l'affichage des messages par défaut du serveur.
-- `/coriom_christmas:date` : affiche la date du calendrier. Avec une date (`AAAA-MM-JJ`), la fige pour un essai ; `nightly` la fait avancer d'un jour à chaque nuit ; `real` revient à la vraie date ; `utc-5` (ou un autre décalage) règle l'heure du calendrier ; `server` revient à l'heure du serveur.
+- `/coriom_christmas:date` : affiche la date du calendrier. Avec une date (`AAAA-MM-JJ`), la fige pour un essai ; `nightly` la fait avancer d'un jour à chaque nuit ; `real` revient à la vraie date ; `utc-5` (ou un autre décalage) règle l'heure du calendrier ; `server` revient à l'heure du serveur, l'heure UTC.
 - `/coriom_christmas:meteo neige|tempete|stop` : lance une chute de neige ou une tempête, ou l'arrête.
 - `/coriom_christmas:gourmand` : fait venir Gourmand tout de suite, pour 5 minutes.
 - `/coriom_christmas:fouettard` : fait venir le Père Fouettard tout de suite, sans lettre.
