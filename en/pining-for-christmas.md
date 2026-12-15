@@ -10,7 +10,7 @@ alternate: /fr/pining-for-christmas/
 > The Christmas add-on by Coriom Studio, known in French as *Noël, ça sent le sapin*.
 > Everything it contains, how to get it in survival and how to use it: the season and the snow, trees, the Advent Calendar, gifts, Santa, creatures, companions, the two bosses, items and every recipe.
 
-**Version covered**: 1.20.0 — guide updated on December 9, 2026
+**Version covered**: 1.20.26 — guide updated on December 15, 2026
 
 ---
 
@@ -19,7 +19,7 @@ alternate: /fr/pining-for-christmas/
 - **Installation**: open the `.mcaddon` file with Minecraft, then activate **both packs** (behavior and resources) in your world settings. No experimental toggles are needed. Requires Minecraft Bedrock 1.26.50 or later.
 - **Languages**: the whole add-on is in English and French, following each player's language.
 - **The Christmas season** runs from **December 1 to January 6**, following the real date. Beanie Zombies, tree music and Nibbles' visits only happen during the season. The Frost King's winter starts a little earlier, on November 23, and ends on January 7 (§2). Blocks, items and recipes work all year round.
-- **The calendar's clock** is universal time (UTC): by default, the day's box opens at 1 a.m. in France and the evening before in America. An operator sets the time zone once, for example `utc+1` (§18).
+- **The calendar's clock** is universal time (UTC): by default, the day's box opens at 1 a.m. in France and the evening before in America. An operator sets the time zone once, for example `/coriom_christmas:date "utc+1"`, quotes included (§18).
 - **Add-on messages** show in the chat, on screen, or both (the default). Each player chooses with `/coriom_christmas:messages chat|screen|both|server` (`server` follows the server's choice).
 - **Music** must be turned on in the options to hear the tree, boss and Nibbles music.
 
@@ -107,11 +107,11 @@ Outside the calendar, Rummage may also come and snatch Christmas Candies (§8).
 
 ### Wrapping a gift
 
-- Use a **Wrapping Paper** (red, green, gold or blue): a window opens.
+- Use a **Wrapping Paper** (red, green, gold or blue): a window opens, in the colors and pattern of the paper you're holding.
 - Choose the recipient: a player who has already visited the world, or **everyone**. A gift for everyone exists only once: the first player to open it keeps it. To treat everyone, wrap one present per player.
 - Choose the occasion: **Christmas** (the default) or **a birthday**.
 - Put in up to **3 stacks** from your inventory, and a short note of up to 120 characters.
-- The gift, in the color of its paper, is placed on a block and shows "For …, from …" (or "Happy birthday …, from …").
+- The gift, in the color of its paper, is placed on a block and shows "For …, from …" (or "Happy birthday …!"). A gift is never placed where another one already stands.
 
 ### Opening it
 
@@ -119,7 +119,8 @@ Outside the calendar, Rummage may also come and snatch Christmas Candies (§8).
 - **From the 25th**, it opens in one hit: the contents pop out and the note shows in the chat. A Christmas gift wrapped between December 25 and January 6 opens right away.
 - **A birthday gift** opens right away, even during Advent.
 - **The sender** can take their gift back, still wrapped, by hitting it while sneaking.
-- Beware: **Beanie Zombies** steal placed gifts (§8). Kill the thief to get the gift back, still wrapped.
+- To unwrap your own gift, hold it and use it in the air (not on a block, where it gets placed): its window shows who it's for and what's inside; the **Unwrap the gift** button gives you back your items and your sheet of paper.
+- Beware: **Beanie Zombies** steal placed gifts (§8). Kill the thief to get the gift back, still wrapped; otherwise, Jingle brings it back the next day.
 
 Three ways to give: under a tree, in the recipient's stocking, or by parcel with the Coriom Mail add-on (§17).
 
@@ -140,6 +141,7 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
   - a turtle shell with Respiration III;
   - a vanilla music disc and treats;
   - a diamond sword with Sharpness II;
+  - a diamond pickaxe with Silk Touch and Efficiency III;
   - a Flame bow and 32 arrows;
   - a Totem of Undying;
   - a Mending book;
@@ -148,7 +150,7 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
   - a Sleigh;
   - a Christmas Sweater, its matching beanie and treats;
   - a surprise: 5 diamonds, the Christmas Star Music Disc, a basket or a reindeer egg.
-- Once confirmed, the letter becomes the **Sealed Letter to Santa**.
+- The letter opens like a **greeting card**, with holly and a golden star. Once confirmed, it becomes the **Sealed Letter to Santa**.
 
 ### Sending it
 
@@ -215,9 +217,9 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
 ### Beanie Zombie
 
 - It spawns at night like a zombie and burns in sunlight. It wears a random Christmas Sweater and beanie.
-- **It raids trees**: it heads for the closest decorated tree, pulls off a random decoration or grabs a placed gift, then runs off with it, avoiding players.
+- **It raids trees**: it heads for the closest decorated tree, pulls off a random decoration or grabs a placed gift, then runs off with it, avoiding players. It only steals when a player is around.
 - **Doors**: it scratches at a wooden door for 40 seconds, then breaks it open. Iron and copper doors hold.
-- **Fighting it**: snowballs hurt it, so snow golems make good tree guards. Killing it gives back what it carries, and a stolen gift stays wrapped. If it gets too far from every player, the stolen item is lost.
+- **Fighting it**: snowballs hurt it, so snow golems make good tree guards. Killing it gives back what it carries, and a stolen gift stays wrapped. Nothing is lost: if it gets away, Jingle brings it back the next day — the gift to its spot under the tree, the decoration back on the tree; failing that, into the stocking, by the bed, or at your feet.
 - **Drops**: 1 to 3 Christmas Candies, and a 5% chance of the sweater or beanie it wears.
 
 ### Frostlings
@@ -257,7 +259,7 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
 ### The Yeti
 
 - A big snow ape that lives **in snowy biomes**. From December 18, at night, it may also come down near any player. It always arrives behind you.
-- **Tracking it**: it leaves **footprints** in the snow that fade after 5 minutes. When it snows, you can't see it from afar, except for its frosty breath. The **Yeti Tracker** (§14) points to the nearest snowy biome.
+- **Tracking it**: it leaves **footprints** in the snow that fade after 5 minutes. From December 9, before the yetis come down, trails of footprints sometimes cross the snow near you at night. When it snows, you can't see it from afar, except for its frosty breath. The **Yeti Tracker** (§14) points to the nearest snowy biome.
 - **Its frost gauge** protects it: while frosted, it only takes a quarter of the damage. Fire, heat (campfire, lava, magma, a torch held in hand) and the Blazing Flask melt it. Once wet, its fur turns grey: it's slower and hits less hard. In the cold, it frosts over again.
 - **It's hungry**: it attacks anyone carrying food nearby, or anyone who hits it. On its first hit, it steals some of your food and runs away. Once full, it leaves everyone alone for a while. Killed, it gives back what it stole.
 - **Distracting it**: throw food on the ground near it. It eats it and stays calm for a few seconds.
@@ -311,7 +313,8 @@ From December 8, at most twice per player per season, Rummage may pop up near a 
   - **its army of Snow Soldiers**: when a monster comes close or one of you is hurt, it raises 3 Snow Soldiers from the ground that pelt the monster for 10 seconds. Monsters ignore them and nothing can hurt them;
   - it fetches the snowballs you throw, sneezes snowflakes and sometimes builds a **Tiny Snowman**;
   - it sniffs out thieving zombies and yeti lairs, and growls in their direction.
-- **Feeding it**: sweet berries, glow berries, cooked cod or salmon, Christmas Candy. The **Ice Bowl** holds up to 8 servings: when hurt, it eats from it on its own.
+- **Its name**: *Baby Yeti* above its hearts, until you give it one with a name tag.
+- **Feeding it**: a Christmas Candy restores 2 hearts, a raw cod or salmon 4 hearts, and a Frozen Candy gives a **BOOST**: all its health back, and no harmful effects for 5 minutes. The **Ice Bowl** holds up to 8 servings: when hurt, it eats from it on its own.
 - **If it falls**, it comes back the next day, with its name, near your bed.
 
 ### The Mini Lich
@@ -322,13 +325,14 @@ From December 8, at most twice per player per season, Rummage may pop up near a 
   - **mini spin**: when a monster is very close, it spins and hits everything around it;
   - **mini ice spikes**: a spike bursts up under the nearest monster, up to 10 blocks away;
   - its hits slow monsters down; in hot places (desert, savanna, badlands, Nether), it hits half as hard and no longer slows.
+- **Ice and Shadow**: its ice spike slows monsters down and gives it back a little health. In the heat or in broad daylight, it is weakened; in the cold or in the dark, it slowly heals. Its name, *Mini Lich*, shows above its hearts until you give it one.
 - At night, snowflakes fall behind it.
-- **Healing it**: a Frozen Candy restores a little health; an Eternal Frost Crystal heals it fully. Falls and cold don't hurt it.
+- **Feeding it**: a rotten flesh restores 2 hearts, a bone 4 hearts, and an Eternal Frost Crystal gives a **BOOST**: all its health back, and no harmful effects for 5 minutes. Falls and cold don't hurt it.
 - **If it falls**, it comes back the next day, with its name, near your bed.
 
 ### Stay or follow
 
-With the Coriom Companions add-on, the Baby Yeti and the Mini Lich join the **Companion Journal**, where you tell them to stay or follow (§17).
+With the Coriom Companions add-on, the Baby Yeti and the Mini Lich join the **Companion Journal**, where you tell them to stay or follow; it shows the Mini Lich's two elements (§17).
 
 ## 10. Père Fouettard (December 6)
 
@@ -427,19 +431,19 @@ With the Coriom Companions add-on, the Baby Yeti and the Mini Lich join the **Co
   - A Blazing Flask melts it.
 - **Wall String of Lights**: use a String of Lights against the **side** of a block (not a tree). It takes the block you aim at and its two neighbors, in a single swag across three blocks; if the wall is shorter or a spot is taken, it fits on two blocks, or one. Strings placed side by side link up. Breaking any of its blocks removes the whole string and gives it back to you. The remote changes the mode of the whole string at once.
 - **Snow Globe**: tap it and snowflakes fall with a jingle.
-- **Yule Log**: eaten in 4 slices (§13).
+- **Yule Log**: eaten in 8 slices (§13).
 - **King Cake**: eaten in 6 slices. **Placed in January**, it hides a bean: whoever finds it gets the **Paper Crown**, and the chat announces "… is the king!". Outside January, no bean. Broken, it only comes back whole if nobody has eaten from it.
 
 ## 13. Treats
 
 | Treat | Effect |
 |---|---|
-| Christmas Candy | A joke in the chat. Also Nibbles' currency |
-| Frozen Candy | For 2 minutes, no slowness and no powder snow freezing |
+| Christmas Candy | 1 drumstick, and a joke in the chat. Also Nibbles' currency |
+| Frozen Candy | 2 drumsticks; for 2 minutes, no slowness and no powder snow freezing |
 | Gingerbread | Speed I for 10 seconds |
-| Hot Chocolate | Regeneration I for 6 seconds; removes slowness and blindness |
-| Yule Log | A block to place: 4 slices to eat |
-| King Cake | A block to place: 6 slices to eat, and a bean in January |
+| Hot Chocolate | Regeneration I for 6 seconds; removes slowness and blindness; you get the bowl back |
+| Yule Log | A block to place: 8 slices of 2 drumsticks |
+| King Cake | A block to place: 6 slices of 2 drumsticks, and a bean in January |
 
 Christmas Candy, Frozen Candy, Gingerbread and Hot Chocolate can be eaten even when you're not hungry. Gingerbread fills 2 drumsticks of the hunger bar, Hot Chocolate 3.
 
@@ -462,9 +466,9 @@ They're worn for fun and give no protection: **6 Christmas Sweaters** (Christmas
 
 - **Eternal Frost Crystal**: at an anvil, it repairs the Frost Axe, Frost Crown and Frost Pavise. It fully heals the Mini Lich. At a crafting table, it makes 8 Eternal Ice or 8 Arrows of Slowness.
 - **Eternal Ice**: ice that never melts, is as slippery as ice and gives a little light.
-- **Frost Axe**: a powerful, sturdy axe. Hold "use" to charge it; once charged, its next hit **freezes** the creature it strikes (never a player), then it recharges for 8 seconds.
+- **Frost Axe**: a powerful, sturdy axe. Hold "use" to charge it; once charged, its next hit **freezes** the creature it strikes in a block of ice for 3 to 5 seconds (never a player). Hitting the ice shatters it and deals heavy damage to the creature trapped inside: the charged hit plus the shatter are enough to kill a zombie. The axe then recharges for 8 seconds.
 - **Frost Crown** (helmet): removes all slowness, protects from powder snow freezing and from being trapped in ice, and gives light around you.
-- **Frost Pavise** (shield): while sneaking, it blocks hits, projectiles and explosions coming from the front. Whoever hits it while you block is slowed down.
+- **Frost Pavise** (shield, in either hand, and shown as a shield in first person): while sneaking, it blocks hits, projectiles and explosions coming from the front. Whoever hits it while you block is slowed down.
 - **Martinet** (Père Fouettard's trophy): a light weapon with big knockback.
 
 ## 15. Every recipe
@@ -577,9 +581,9 @@ P = paper · D = red (red), green (green), yellow (gold) or blue (blue) dye
 
 **Christmas Candy** (4), shapeless: cocoa beans + sugar + paper.
 
-**Gingerbread** (4), shapeless: wheat + sugar + honey bottle.
+**Gingerbread** (4), fits the 2 × 2 inventory grid: wheat and sugar on top, honey bottle bottom left. You get the empty bottle back.
 
-**Hot Chocolate** (1), shapeless: cocoa beans + sugar + milk bucket + bowl.
+**Hot Chocolate** (1), fits the 2 × 2 inventory grid: cocoa beans and sugar on top, milk bucket and bowl below. You get the empty bucket back.
 
 **Yule Log** (1)
 ```
@@ -702,7 +706,7 @@ N = snow block · L = white wool
 
 - **Coriom Mail**:
   - post your Letter to Santa in a mailbox, and get his reply by mail;
-  - receive a letter from Santa at the start of the season, then a thank-you letter after Christmas;
+  - receive a letter from Santa at the start of the season, then a thank-you letter after Christmas; from Coriom Mail 1.9.0, they open as greeting cards;
   - a letter from Saint Nicholas announces Père Fouettard;
   - send your gifts by parcel.
 - **Coriom Companions**:
@@ -718,8 +722,9 @@ N = snow block · L = white wool
 
 **For operators** (no cheats needed):
 - `/coriom_christmas:server_messages chat|screen|both`: the server's default message display.
-- `/coriom_christmas:date`: shows the calendar date. With a date (`YYYY-MM-DD`), freezes it for testing; `nightly` moves it forward one day each night; `real` goes back to the real date; `utc-5` (or another offset) sets the calendar's time zone; `server` goes back to the server's clock, which is UTC.
+- `/coriom_christmas:date`: shows the calendar date. With a date (`YYYY-MM-DD`), freezes it for testing; `nightly` moves it forward one day each night; `real` goes back to the real date; `"utc-5"` (or another offset, always in quotes: `"utc+1"`, `"utc+5:30"`) sets the calendar's time zone; `server` goes back to the server's clock, which is UTC.
 - `/coriom_christmas:meteo neige|tempete|stop`: starts a snowfall (`neige`) or a storm (`tempete`), or stops it.
+- `/coriom_christmas:cadeaux`: lists the gifts never opened and where they are known to be; with a number, puts that gift back in your hand. The first copy opened empties the other: no item is ever duplicated.
 - `/coriom_christmas:gourmand`: brings Nibbles right away, for 5 minutes.
 - `/coriom_christmas:fouettard`: brings Père Fouettard right away, without a letter.
 - `/coriom_christmas:roi_givre [1|2|3]`: starts a Frost King fight right away, optionally at the given phase.
