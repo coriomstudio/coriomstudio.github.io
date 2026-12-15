@@ -10,7 +10,7 @@ alternate: /en/pining-for-christmas/
 > L'add-on de Noël de Coriom Studio, publié en anglais sous le nom *Pining for Christmas*.
 > Tout ce qu'il contient, comment l'obtenir en survie et comment s'en servir : la saison et la neige, les sapins, le calendrier de l'Avent, les cadeaux, le Père Noël, les créatures, les compagnons, les deux boss, les objets et toutes les recettes.
 
-**Version décrite** : 1.20.0 — guide mis à jour le 9 décembre 2026
+**Version décrite** : 1.20.26 — guide mis à jour le 15 décembre 2026
 
 ---
 
@@ -19,7 +19,7 @@ alternate: /en/pining-for-christmas/
 - **Installation** : ouvre le fichier `.mcaddon` avec Minecraft, puis active **les deux packs** (comportements et ressources) dans les réglages du monde. Aucune option expérimentale n'est nécessaire. Il faut Minecraft Bedrock 1.26.50 ou plus récent.
 - **Langues** : tout l'add-on est en français et en anglais, selon la langue de chaque joueur.
 - **La saison de Noël** va du **1er décembre au 6 janvier**, d'après la vraie date. Les zombies à bonnet, la musique des sapins et les visites de Gourmand n'ont lieu que pendant la saison. L'hiver du Roi Givre commence un peu plus tôt, le 23 novembre, et finit le 7 janvier (§2). Les blocs, les objets et les recettes, eux, marchent toute l'année.
-- **L'heure du calendrier** est l'heure universelle (UTC) : sans réglage, la case du jour s'ouvre à 1 h du matin en France et la veille au soir en Amérique. Un opérateur règle le fuseau une fois, par exemple `utc+1` (§18).
+- **L'heure du calendrier** est l'heure universelle (UTC) : sans réglage, la case du jour s'ouvre à 1 h du matin en France et la veille au soir en Amérique. Un opérateur règle le fuseau une fois, par exemple `/coriom_christmas:date "utc+1"`, avec les guillemets (§18).
 - **Les messages** de l'add-on s'affichent dans le chat, à l'écran ou les deux (par défaut). Chaque joueur choisit avec `/coriom_christmas:messages chat|screen|both|server` (`server` suit le choix du serveur).
 - **La musique** du jeu doit être activée dans les options pour entendre la musique des sapins, des boss et de Gourmand.
 
@@ -107,11 +107,11 @@ Hors du calendrier, Farfouille peut aussi venir chiper des papillotes (§8).
 
 ### Emballer un cadeau
 
-- Utilise un **papier cadeau** (rouge, vert, doré ou bleu) : une fenêtre s'ouvre.
+- Utilise un **papier cadeau** (rouge, vert, doré ou bleu) : une fenêtre s'ouvre, aux couleurs et au motif du papier que tu tiens.
 - Choisis le destinataire : un joueur déjà venu dans le monde, ou **tout le monde**. Un cadeau pour tout le monde n'existe qu'en un exemplaire : le premier qui l'ouvre le garde. Pour gâter chacun, emballe un paquet par joueur.
 - Choisis ce que tu fêtes : **Noël** (par défaut) ou **un anniversaire**.
 - Mets-y jusqu'à **3 piles** de ton inventaire, et un petit mot de 120 caractères au plus.
-- Le cadeau, de la couleur du papier, se pose sur un bloc et affiche « Pour …, de … » (ou « Bon anniversaire …, de … »).
+- Le cadeau, de la couleur du papier, se pose sur un bloc et affiche « Pour …, de … » (ou « Bon anniversaire … ! »). Un cadeau ne se pose jamais à la place d'un autre.
 
 ### L'ouvrir
 
@@ -119,7 +119,8 @@ Hors du calendrier, Farfouille peut aussi venir chiper des papillotes (§8).
 - **À partir du 25**, il s'ouvre d'un coup : le contenu sort, et le mot s'affiche dans le chat. Un cadeau de Noël emballé entre le 25 décembre et le 6 janvier s'ouvre tout de suite.
 - **Un cadeau d'anniversaire** s'ouvre tout de suite, même pendant l'Avent.
 - **L'expéditeur** reprend son cadeau, toujours emballé, d'un coup en restant accroupi.
-- Attention : les **zombies à bonnet** volent les cadeaux posés (§8). Tue le voleur pour récupérer le paquet, toujours fermé.
+- Pour défaire ton propre paquet, tiens-le en main et utilise-le dans le vide (pas sur un bloc, où il se pose) : sa fenêtre montre pour qui il est et ce qu'il contient ; le bouton **Défaire le paquet** te rend tes objets et ta feuille de papier.
+- Attention : les **zombies à bonnet** volent les cadeaux posés (§8). Tue le voleur pour récupérer le paquet, toujours fermé ; sinon, Grelot le rapporte le lendemain.
 
 Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou par colis avec l'add-on Coriom Mail (§17).
 
@@ -140,6 +141,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
   - une carapace de tortue Apnée III ;
   - un disque du jeu et des friandises ;
   - une épée en diamant Tranchant II ;
+  - une pioche en diamant Toucher de soie et Efficacité III ;
   - un arc Flamme et 32 flèches ;
   - un totem d'immortalité ;
   - un livre Raccommodage ;
@@ -148,7 +150,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
   - un traîneau ;
   - un pull de Noël, son bonnet assorti et des friandises ;
   - une surprise : 5 diamants, le Disque de l'Étoile, un panier ou un œuf de renne.
-- Une fois validée, la lettre devient la **Lettre au Père Noël cachetée**.
+- La lettre s'ouvre comme une **carte de vœux**, avec du houx et une étoile dorée. Une fois validée, elle devient la **Lettre au Père Noël cachetée**.
 
 ### L'envoyer
 
@@ -215,9 +217,9 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
 ### Zombie à bonnet
 
 - Il apparaît la nuit, comme un zombie, et brûle au soleil. Il porte un pull de Noël et un bonnet au hasard.
-- **Il pille les sapins** : il vise le sapin décoré le plus proche, arrache une décoration au hasard ou prend un cadeau posé, puis s'enfuit avec, en évitant les joueurs.
+- **Il pille les sapins** : il vise le sapin décoré le plus proche, arrache une décoration au hasard ou prend un cadeau posé, puis s'enfuit avec, en évitant les joueurs. Il ne vole que lorsqu'un joueur est dans les parages.
 - **Les portes** : il gratte une porte en bois pendant 40 secondes, puis la force. Les portes en fer et en cuivre lui résistent.
-- **Le combattre** : les boules de neige le blessent, donc des golems de neige défendent bien un sapin. Le tuer rend ce qu'il porte, et un cadeau volé reste fermé. S'il s'éloigne trop de tous les joueurs, l'objet volé est perdu.
+- **Le combattre** : les boules de neige le blessent, donc des golems de neige défendent bien un sapin. Le tuer rend ce qu'il porte, et un cadeau volé reste fermé. Rien n'est perdu : s'il s'échappe, Grelot rapporte le lendemain le paquet à sa place au pied du sapin, la décoration sur le sapin ; à défaut, dans la chaussette, près du lit ou à tes pieds.
 - **Butin** : 1 à 3 papillotes, et 5 % de chances d'avoir le pull ou le bonnet qu'il porte.
 
 ### Les Givrelins
@@ -257,7 +259,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
 ### Le yéti
 
 - Un gros singe des neiges qui vit **dans les biomes enneigés**. À partir du 18 décembre, la nuit, il peut aussi descendre près de n'importe quel joueur. Il arrive toujours dans ton dos.
-- **Le pister** : il laisse des **empreintes** dans la neige, qui s'effacent au bout de 5 minutes. Quand il neige, on ne le voit plus de loin, sauf son souffle de givre. Le **Pisteur de yéti** (§14) indique le biome enneigé le plus proche.
+- **Le pister** : il laisse des **empreintes** dans la neige, qui s'effacent au bout de 5 minutes. Dès le 9 décembre, avant que les yétis descendent, des traces d'empreintes traversent parfois la neige près de toi, la nuit. Quand il neige, on ne le voit plus de loin, sauf son souffle de givre. Le **Pisteur de yéti** (§14) indique le biome enneigé le plus proche.
 - **Sa jauge de givre** le protège : givré, il ne prend qu'un quart des coups. Le feu, la chaleur (feu de camp, lave, magma, torche tenue en main) et la fiole ardente la font fondre. Mouillé, sa fourrure devient grise : il est plus lent et frappe moins fort. Dans le froid, il se givre de nouveau.
 - **Il a faim** : il attaque qui porte de la nourriture près de lui, ou qui le frappe. Au premier coup, il te vole de la nourriture et s'enfuit. Repu, il laisse tout le monde tranquille un moment. Tué, il rend ce qu'il a volé.
 - **Le distraire** : jette de la nourriture par terre près de lui. Il la mange et reste calme quelques secondes.
@@ -311,7 +313,8 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
   - **son armée de soldats de neige** : quand un monstre approche ou que vous êtes blessés, il fait sortir du sol 3 soldats de neige qui bombardent le monstre pendant 10 secondes. Les monstres les ignorent et rien ne les blesse ;
   - il rapporte les boules de neige que tu lances, éternue des flocons et pose parfois un **mini bonhomme de neige** ;
   - il flaire les zombies voleurs et les antres de yéti, et grogne dans leur direction.
-- **Le nourrir** : baies sucrées, baies lumineuses, morue ou saumon cuits, papillote. La **Gamelle de glace** garde jusqu'à 8 portions : blessé, il y mange tout seul.
+- **Son nom** : *Petit yéti* au-dessus de ses cœurs, tant que tu ne lui en donnes pas un avec une étiquette.
+- **Le nourrir** : une papillote rend 2 cœurs, un cabillaud ou un saumon cru 4 cœurs, et une papillote gelée donne un **BOOST** : toute sa vie, et plus aucun effet néfaste pendant 5 minutes. La **Gamelle de glace** garde jusqu'à 8 portions : blessé, il y mange tout seul.
 - **S'il tombe**, il revient le lendemain, avec son nom, près de ton lit.
 
 ### La mini liche
@@ -322,13 +325,14 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
   - **mini tournoiement** : quand un monstre est tout près, elle tournoie et frappe tous ceux qui l'entourent ;
   - **mini pics de glace** : un pic jaillit sous le monstre le plus proche, jusqu'à 10 blocs ;
   - ses coups ralentissent ; au chaud (désert, savane, badlands, Nether), elle frappe deux fois moins fort et ne ralentit plus.
+- **Glace et Ombre** : son pic de glace ralentit les monstres et lui rend un peu de vie. À la chaleur ou en plein jour, elle est affaiblie ; au froid ou dans le noir, elle se soigne doucement. Son nom, *Mini liche*, s'affiche au-dessus de ses cœurs tant que tu ne lui en donnes pas un.
 - La nuit, des flocons tombent derrière elle.
-- **La soigner** : une papillote gelée rend un peu de vie ; un cristal de givre éternel la soigne entièrement. Ni les chutes ni le froid ne la blessent.
+- **La nourrir** : une chair de zombie rend 2 cœurs, un os 4 cœurs, et un cristal de givre éternel donne un **BOOST** : toute sa vie, et plus aucun effet néfaste pendant 5 minutes. Ni les chutes ni le froid ne la blessent.
 - **Si elle tombe**, elle revient le lendemain, avec son nom, près de ton lit.
 
 ### Rester ou suivre
 
-Avec l'add-on Coriom Companions, le petit yéti et la mini liche rejoignent le **carnet des compagnons**, où tu leur dis de rester ou de suivre (§17).
+Avec l'add-on Coriom Companions, le petit yéti et la mini liche rejoignent le **carnet des compagnons**, où tu leur dis de rester ou de suivre ; il montre les deux éléments de la mini liche (§17).
 
 ## 10. Le Père Fouettard (6 décembre)
 
@@ -427,19 +431,19 @@ Avec l'add-on Coriom Companions, le petit yéti et la mini liche rejoignent le *
   - Une fiole ardente le fait fondre.
 - **Guirlande murale** : utilise une guirlande lumineuse contre le **côté** d'un bloc (pas contre un sapin). Elle prend la case visée et ses deux voisines, en un seul feston sur trois blocs ; si le mur est plus court ou qu'une case est prise, elle tient sur deux blocs, ou sur un. Des guirlandes posées côte à côte s'enchaînent. Casser l'un de ses blocs retire toute la guirlande et te la rend. La télécommande change le mode de toute la guirlande d'un coup.
 - **Boule à neige** : tapée, ses flocons tombent avec un tintement.
-- **Bûche de Noël** : se mange en 4 parts (§13).
+- **Bûche de Noël** : se mange en 8 parts (§13).
 - **Galette des rois** : se mange en 6 parts. **Posée en janvier**, elle cache une fève : qui la trouve reçoit la **Couronne en carton**, et le chat annonce « … est le roi ! ». Hors de janvier, pas de fève. Cassée, elle ne se rend entière que si personne n'y a touché.
 
 ## 13. Les friandises
 
 | Friandise | Effet |
 |---|---|
-| Papillote | Une blague dans le chat. C'est aussi la monnaie de Gourmand |
-| Papillote gelée | Pendant 2 minutes, plus de lenteur ni de gel de la poudreuse |
+| Papillote | 1 cuisse, et une blague dans le chat. C'est aussi la monnaie de Gourmand |
+| Papillote gelée | 2 cuisses ; pendant 2 minutes, plus de lenteur ni de gel de la poudreuse |
 | Pain d'épices | Vitesse I pendant 10 secondes |
-| Chocolat chaud | Régénération I pendant 6 secondes ; enlève la lenteur et l'aveuglement |
-| Bûche de Noël | Un bloc à poser : 4 parts à manger |
-| Galette des rois | Un bloc à poser : 6 parts à manger, et une fève en janvier |
+| Chocolat chaud | Régénération I pendant 6 secondes ; enlève la lenteur et l'aveuglement ; le bol te revient |
+| Bûche de Noël | Un bloc à poser : 8 parts de 2 cuisses |
+| Galette des rois | Un bloc à poser : 6 parts de 2 cuisses, et une fève en janvier |
 
 La papillote, la papillote gelée, le pain d'épices et le chocolat chaud se mangent même quand on n'a pas faim. Le pain d'épices remplit 2 cuisses de la barre de faim, le chocolat chaud 3.
 
@@ -462,9 +466,9 @@ Ils se portent pour le plaisir, sans protéger : **6 pulls de Noël** (au sapin,
 
 - **Cristal de givre éternel** : à l'enclume, il répare la hache, la couronne et le pavois de givre. Il soigne entièrement la mini liche. À l'établi, il donne 8 glaces éternelles ou 8 flèches de lenteur.
 - **Glace éternelle** : une glace qui ne fond jamais, glisse comme la glace et éclaire un peu.
-- **Hache de givre** : une hache puissante et solide. Maintiens « utiliser » pour la charger ; chargée, son prochain coup **gèle** la créature touchée (jamais un joueur), puis elle se recharge 8 secondes.
+- **Hache de givre** : une hache puissante et solide. Maintiens « utiliser » pour la charger ; chargée, son prochain coup **gèle** la créature touchée dans un bloc de glace, de 3 à 5 secondes (jamais un joueur). Frapper la glace la brise et blesse durement la créature prisonnière : le coup chargé et le bris suffisent à tuer un zombie. La hache se recharge ensuite 8 secondes.
 - **Couronne de givre** (casque) : elle enlève toute lenteur, protège du gel de la poudreuse et de la prise dans la glace, et éclaire autour de toi.
-- **Pavois de givre** (bouclier) : accroupi, il bloque les coups, les projectiles et les explosions venus de devant. Qui le frappe pendant que tu bloques est ralenti.
+- **Pavois de givre** (bouclier, dans une main comme dans l'autre, et vu comme un bouclier à la première personne) : accroupi, il bloque les coups, les projectiles et les explosions venus de devant. Qui le frappe pendant que tu bloques est ralenti.
 - **Martinet** (trophée du Père Fouettard) : une arme légère au gros recul.
 
 ## 15. Toutes les recettes
@@ -577,9 +581,9 @@ P = papier · D = colorant rouge (rouge), vert (vert), jaune (doré) ou bleu (bl
 
 **Papillotes** (4), en vrac : fèves de cacao + sucre + papier.
 
-**Pains d'épices** (4), en vrac : blé + sucre + fiole de miel.
+**Pains d'épices** (4), tient dans la grille 2 × 2 de l'inventaire : blé et sucre en haut, fiole de miel en bas à gauche. La fiole vide te revient.
 
-**Chocolat chaud** (1), en vrac : fèves de cacao + sucre + seau de lait + bol.
+**Chocolat chaud** (1), tient dans la grille 2 × 2 de l'inventaire : fèves de cacao et sucre en haut, seau de lait et bol en bas. Le seau vide te revient.
 
 **Bûche de Noël** (1)
 ```
@@ -702,7 +706,7 @@ N = bloc de neige · L = laine blanche
 
 - **Coriom Mail** :
   - poste ta lettre au Père Noël dans une boîte aux lettres, et reçois sa réponse par la poste ;
-  - reçois une lettre du Père Noël au début de la saison, puis une lettre de remerciement après Noël ;
+  - reçois une lettre du Père Noël au début de la saison, puis une lettre de remerciement après Noël ; à partir de Coriom Mail 1.9.0, elles s'ouvrent en carte de vœux ;
   - une lettre de Saint-Nicolas annonce le Père Fouettard ;
   - envoie tes cadeaux par colis.
 - **Coriom Companions** :
@@ -718,8 +722,9 @@ N = bloc de neige · L = laine blanche
 
 **Pour les opérateurs** (sans activer les triches) :
 - `/coriom_christmas:server_messages chat|screen|both` : l'affichage des messages par défaut du serveur.
-- `/coriom_christmas:date` : affiche la date du calendrier. Avec une date (`AAAA-MM-JJ`), la fige pour un essai ; `nightly` la fait avancer d'un jour à chaque nuit ; `real` revient à la vraie date ; `utc-5` (ou un autre décalage) règle l'heure du calendrier ; `server` revient à l'heure du serveur, l'heure UTC.
+- `/coriom_christmas:date` : affiche la date du calendrier. Avec une date (`AAAA-MM-JJ`), la fige pour un essai ; `nightly` la fait avancer d'un jour à chaque nuit ; `real` revient à la vraie date ; `"utc-5"` (ou un autre décalage, toujours entre guillemets : `"utc+1"`, `"utc+5:30"`) règle l'heure du calendrier ; `server` revient à l'heure du serveur, l'heure UTC.
 - `/coriom_christmas:meteo neige|tempete|stop` : lance une chute de neige ou une tempête, ou l'arrête.
+- `/coriom_christmas:cadeaux` : liste les cadeaux jamais ouverts et où on les sait ; avec un numéro, remet ce paquet en main. Le premier paquet ouvert vide l'autre : aucun objet en double.
 - `/coriom_christmas:gourmand` : fait venir Gourmand tout de suite, pour 5 minutes.
 - `/coriom_christmas:fouettard` : fait venir le Père Fouettard tout de suite, sans lettre.
 - `/coriom_christmas:roi_givre [1|2|3]` : lance un combat contre le Roi Givre tout de suite, éventuellement à la phase donnée.
