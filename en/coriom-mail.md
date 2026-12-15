@@ -10,7 +10,7 @@ alternate: /fr/coriom-mail/
 > The mail add-on by Coriom Studio, known in French as *Courrier*.
 > What you need to know to play with it: craft and place your mailbox, write, post and read a letter, send a parcel, and let Stampy, the carrier pigeon, carry your mail.
 
-**Version covered**: 1.8.7 — guide updated on December 6, 2026
+**Version covered**: 1.10.6 — guide updated on December 15, 2026
 
 ---
 
@@ -59,6 +59,8 @@ On a phone, to close the keyboard, touch next to the box.
 
 You can only write to players who have already been in the world.
 
+The Mail windows are dressed up: letters are written and read on **airmail paper**, parcels are packed and opened in **kraft cardboard**. On this light paper, light colours in a letter turn darker so they stay easy to read. A letter from another add-on can bring its own look: with Pining for Christmas, Christmas letters open as a **greeting card**.
+
 ## 3. Posting and reading
 
 - **Posting**: sealed letter in hand, **tap a mailbox**, yours or the recipient's. The letter goes to their home, and the flag of their mailboxes goes up.
@@ -73,7 +75,7 @@ You can only write to players who have already been in the world.
 4. Press **Tie up the parcel**: the items leave your inventory and you hold a **Parcel for…**. If something goes wrong, nothing leaves and you keep everything.
 5. **Post it** like a letter: parcel in hand, tap a mailbox.
 
-Changed your mind before posting it? Parcel in hand, tap the air, then **Unpack the parcel**: your items come back.
+Changed your mind before posting it? Parcel in hand, tap the air, then **Unpack the parcel**: your items come back, and so does the empty parcel.
 
 **Receiving a parcel**: it waits in your mailbox like a letter. Parcel in hand, tap the air to see who sent it, their note and what is inside, then **Open the parcel**: the items go into your inventory, or at your feet if it is full. Everything arrives as it was: enchantments, written books, and even the contents of a bundle or a Shulker Box.
 
@@ -98,7 +100,7 @@ Stampy carries your mail to your mailbox and goes to collect it for you.
 
 **He only obeys you.** Another player who taps him is told that this pigeon isn't theirs.
 
-**He eats seeds**: Wheat, Pumpkin, Melon or Beetroot Seeds. Give him some to heal him.
+**What he eats**: Seeds (Wheat, Pumpkin, Melon or Beetroot Seeds) give him back 2 hearts, Bread 4 hearts. A **Glistering Melon Slice** gives him back all his health, with a 5-minute BOOST.
 
 **If he falls**, he comes back the next day near your bed, or near you. No need for a new egg.
 
