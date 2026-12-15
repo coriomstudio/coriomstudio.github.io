@@ -10,7 +10,7 @@ alternate: /en/coriom-mail/
 > L'add-on Courrier de Coriom Studio, publié sous le nom *Coriom Mail*.
 > Ce qu'il faut savoir pour jouer avec : fabriquer et poser sa boîte aux lettres, écrire, poster et lire une lettre, envoyer un colis, faire porter son courrier par Stampy, le pigeon voyageur.
 
-**Version décrite** : 1.8.7 — guide mis à jour le 6 décembre 2026
+**Version décrite** : 1.10.6 — guide mis à jour le 15 décembre 2026
 
 ---
 
@@ -59,6 +59,8 @@ Sur téléphone, pour fermer le clavier, touche à côté de la case.
 
 On ne peut écrire qu'aux joueurs qui sont déjà venus dans le monde.
 
+Les fenêtres du Courrier ont leur habillage : la lettre s'écrit et se lit sur du **papier par avion**, le colis se prépare et s'ouvre dans du **carton kraft**. Sur ce papier clair, les couleurs claires d'une lettre passent en plus foncé pour rester lisibles. Une lettre d'un autre add-on peut apporter le sien : avec Ça sent le sapin, les lettres de Noël s'ouvrent en **carte de vœux**.
+
 ## 3. Poster et lire
 
 - **Poster** : lettre cachetée en main, **tape une boîte aux lettres**, la tienne ou celle de la personne. La lettre part chez elle, et le drapeau de ses boîtes se lève.
@@ -73,7 +75,7 @@ On ne peut écrire qu'aux joueurs qui sont déjà venus dans le monde.
 4. Appuie sur **Ficeler le colis** : les objets quittent ton inventaire et tu tiens un **Colis pour…**. Si quelque chose ne va pas, rien ne part et tu gardes tout.
 5. **Poste-le** comme une lettre : colis en main, tape une boîte aux lettres.
 
-Tu as changé d'avis avant de le poster ? Colis en main, tape dans le vide, puis **Défaire le colis** : tes objets reviennent.
+Tu as changé d'avis avant de le poster ? Colis en main, tape dans le vide, puis **Défaire le colis** : tes objets reviennent, et le colis vide aussi.
 
 **Recevoir un colis** : il t'attend dans ta boîte comme une lettre. Colis en main, tape dans le vide pour voir qui l'envoie, son mot et ce qu'il contient, puis **Ouvrir le colis** : les objets arrivent dans ton inventaire, ou à tes pieds s'il est plein. Tout arrive tel quel : enchantements, livres écrits, et même le contenu d'un sac ou d'une boîte de Shulker.
 
@@ -98,7 +100,7 @@ Stampy porte ton courrier à ta boîte et va le relever pour toi.
 
 **Il n'obéit qu'à toi.** Un autre joueur qui le tape s'entend dire que ce pigeon n'est pas à lui.
 
-**Il se nourrit de graines** : graines de blé, de citrouille, de pastèque ou de betterave. Donne-lui-en pour le soigner.
+**Ce qu'il mange** : les graines (de blé, de citrouille, de pastèque ou de betterave) lui rendent 2 cœurs, le pain 4 cœurs. Une **tranche de pastèque scintillante** lui rend toute sa vie, avec un BOOST de 5 minutes.
 
 **S'il tombe**, il revient le lendemain près de ton lit, ou près de toi. Pas besoin d'un nouvel œuf.
 
