@@ -1,13 +1,15 @@
 ---
 layout: default
-title: "Player Guide — Halloween"
+title: "Halloween: Jack O' Frights — Player Guide"
 lang: en
 permalink: /en/halloween/
 alternate: /fr/halloween/
 ---
-# Player Guide — Halloween
+# Halloween: Jack O' Frights — Player Guide
 
-**Version described**: 1.20.7 — guide updated on December 6, 2026
+> The Halloween add-on by Coriom Studio, known in French as *Halloween, ça fiche la ci-trouille !*
+
+**Version described**: 1.22.11 — guide updated on December 18, 2026
 
 ---
 
@@ -16,10 +18,10 @@ What the Halloween add-on contains, how to get everything in survival and how to
 ## 1. Getting started
 
 - **The Halloween season** runs from October 1 to November 7, one week after October 31. Halloween creatures only appear during the season; items and blocks can be crafted all year round. An operator can change this setting (§10).
-- **Music** must be turned on in the options to hear the graveyard and vampire music.
+- **Music** must be turned on in the options to hear the graveyard and vampire music. It only plays during the season.
 - **Candies** have a few surprises in store (§11).
 - **Companions**: five Halloween companions to win, who follow you everywhere (§13), and a home for the Shadow ones, the mini crypt (§14).
-- **The Gravedigger's letters**: if the Mail add-on is installed, he writes to every player at the start of the season, before the final event, and one last time at the end of November. Each letter arrives once a year, in the mailbox.
+- **The Gravedigger's letters**: if the Mail add-on is installed, he writes to every player at the start of the season, before the final event, and one last time once the season is over, from November 8. Each letter arrives once a year, in the mailbox.
 
 ## 2. Creatures
 
@@ -418,21 +420,23 @@ His health bar keeps its three thirds, but each phase is harder, and **his sword
 
 ## 13. Companions
 
-Five Halloween companions bond with a player and follow them everywhere. Each one has its role (combat, support or utility) and its element: fire, air, or **shadow**, which loves the night and darkness and fears broad daylight. Combat companions only go after monsters, never a player, a villager, an enderman or a piglin.
+Five Halloween companions bond with a player and follow them everywhere. Each one has its role (combat, support or utility) and its element: fire, air, or **shadow**, which loves the night and darkness and fears broad daylight. Combat companions only go after monsters, never a player, a villager, an enderman or a piglin. Fire loves heat and fears the cold: in the snow, Pumpky hits less hard and no longer sets anything on fire. Air loves heights and dislikes being underground.
 
 | Companion | Role | How to get it | What it does | Food |
 |---|---|---|---|---|
-| **Pumpky**, the little ardent pumpkin | Combat · Fire | On your first hard mode victory, you receive a living ember (§12); with a Halloween pumpkin, it gives a dormant ardent pumpkin (§8), to use on a block. | It dives at monsters within 15 blocks, hits them and sets them on fire. It is a **bulwark**: monsters go after it, it takes less damage, and whoever hits it catches fire. It gives off a little light; when hurt, it chars. | Horseman's ember; coal or charcoal, a little. |
-| **Draculito**, the mini Dracula | Combat · Shadow | The vampire sometimes drops a sleeping Draculito, a little coffin (§9); use it on a block. | He turns into a bat, swoops on a monster he can see within 15 blocks, bites it (the bite heals him) and comes back near you. In broad daylight, he stays a bat and circles you without fighting. | Blood vial. |
-| **Boo**, the little ghost | Support · Shadow | The turquoise ghost (§2), with a candy in hand: its "Tame" button. Boo is born white, or more rarely blue. | When a monster comes within 6 blocks of you, he goes "Boo!": you become **invisible** for 8 seconds and the monsters around back away. He does it again 20 seconds later. In broad daylight, he no longer hides you. | Candy. |
-| **Candlewick**, the living candelabra | Utility · Fire | A placed haunted candelabra (§2), with a horseman's ember in hand: its "Wake" button. She keeps the candelabra's color. | She **lights your way** wherever she follows you. In the dark, she puts on her wicked face and sniggers. | Horseman's ember. |
-| **Looty**, the enchanted broom | Utility · Air | A witch killed by a player sometimes drops a sleeping broom (§9); use it on a block. | He **picks things up for you** within 10 blocks: he spins around, turns into a little flying broom, fetches the item and brings it back to you. | Flying powder. |
+| **Pumpky**, the little ardent pumpkin | Combat · Fire | On your first hard mode victory, you receive a living ember (§12); with a Halloween pumpkin, it gives a dormant ardent pumpkin (§8), to use on a block. | It dives at monsters within 15 blocks, hits them and sets them on fire. It is a **bulwark**: monsters go after it, it takes less damage, and whoever hits it catches fire. It gives off a little light; when hurt, it chars. | Coal or charcoal (+2 ❤); pumpkin pie (+4 ❤). **Boost**: horseman's ember. |
+| **Draculito**, the mini Dracula | Combat · Shadow | The vampire sometimes drops a sleeping Draculito, a little coffin (§9); use it on a block. | He turns into a bat, swoops on a monster he can see within 15 blocks, bites it (the bite heals him) and comes back near you. In broad daylight, he stays a bat and circles you without fighting. | Rotten flesh (+2 ❤); raw beef (+4 ❤). **Boost**: blood vial. |
+| **Boo**, the little ghost | Support · Shadow | The turquoise ghost (§2), with a candy in hand: its "Tame" button. Boo is born white, or more rarely blue. | When a monster comes within 6 blocks of you, he goes "Boo!": you become **invisible** for 8 seconds and the monsters around back away. He does it again 20 seconds later. In broad daylight, he no longer hides you. | Candy (+2 ❤); glow berries (+4 ❤). **Boost**: cake. |
+| **Candlewick**, the living candelabra | Utility · Fire | A placed haunted candelabra (§2), with a horseman's ember in hand: its "Wake" button. She keeps the candelabra's color. | She **lights your way** wherever she follows you. In the dark, she puts on her wicked face and sniggers. | Torch (+2 ❤); honeycomb (+4 ❤). **Boost**: candle (any colour). |
+| **Looty**, the enchanted broom | Utility · Air | A witch killed by a player sometimes drops a sleeping broom (§9); use it on a block. | He **picks things up for you** within 10 blocks: he spins around, turns into a little flying broom, fetches the item and brings it back to you. | Stick (+2 ❤); wheat (+4 ❤). **Boost**: flying powder. |
 
 - **Its health** shows under its name. To heal it, use its food on it.
-- **When it falls**, it comes back the next day near your bed (the same evening if it is tied to a mini crypt, §14).
+- **Its name**: give it one of your own with a name tag. It keeps it, even if it falls and comes back.
+- **The boost**: give it its boost food: it gets all its health back and, for 5 minutes, nothing can touch it.
+- **When it falls**, it comes back the next real-life day near your bed (as soon as night falls in the game if it is tied to a mini crypt, §14).
 - **Only one of each per player**: if you already have this companion, with you, resting or waiting to come back, the item that brings it to life stays in your hand and a message tells you so.
 - **Boo's bow** (§8): with the bow in hand, his "Dress" button; with a dye in hand, "Dye" (sixteen colors); sneaking, empty-handed, "Undress". Boo keeps the color of his bow.
-- **The Companions notebook**: with the Companions add-on installed, the notebook shows your companions, makes them stay put or follow you, sends them to rest at their home and calls them back.
+- **The Petdex**: with the Companions add-on installed, the Petdex shows your companions, makes them stay put or follow you, sends them to rest at their home, calls them back and renames them.
 
 ## 14. The mini crypt
 
@@ -442,3 +446,4 @@ The mini crypt is the **home of the Shadow companions**: Draculito, Boo, and tho
 - **Life at the crypt**: a Shadow companion sleeps there by day and plays around it at night.
 - **The shadow reserve**: while it sleeps at its crypt, it fills up with shadow; a full day fills it. Once taken back, it holds out in broad daylight for up to **10 minutes**: Draculito keeps his shape and fights, Boo keeps hiding you. Once the reserve is empty, it fears the sun again.
 - **Back at dusk**: when it falls, a companion tied to a crypt comes back out of it the same evening, at nightfall, instead of waiting for the next day.
+- **The fog**: at night, a purple mist wraps around the crypt.

@@ -10,7 +10,7 @@ alternate: /fr/coriom-companions/
 > *Coriom Companions*, the companion add-on by Coriom Studio.
 > The Petdex, kennels, Plip, Zephyr, Lugger and the companions of the studio's other add-ons: what they do and how to use them.
 
-**Version covered**: 1.5.8 — guide updated on December 17, 2026
+**Version covered**: 1.5.8 — guide updated on December 18, 2026
 
 ---
 
@@ -105,7 +105,7 @@ Type **`/coriom_companions:habitat`**: for each of your nearby companions, it gi
 - **Her gestures**, when you tap her:
   - **Heal**: she heals you right away if she has a heal left. Not if you have all your health, or where it's hot;
   - **Refill**, with a water bottle in hand: she gets all her heals back.
-- **When you're in good shape**, she heals your most hurt companion, or the most hurt player around her.
+- **When you're in good shape**, she heals the most hurt companion of yours or player around her, if they are below half health. She always keeps her last heal for you.
 - **Her environment**: she likes biomes with water (oceans, rivers, beaches, swamps). Rain, the fountain or a body of water in another biome only refill her. She fears **heat** (desert, savanna, badlands, the whole Nether). Somewhere hot and dry, she **evaporates**: no more refilling, and one heal less every 30 seconds. In water, in rain or with a bottle, she still fills up where it's hot.
 - **Feeding her**: dried kelp (+2 ❤); raw cod or raw salmon (+4 ❤); BOOST: prismarine crystals (§4).
 - **Getting her**: the **Plip Vial** (§10), used in hand.
@@ -122,7 +122,7 @@ Type **`/coriom_companions:habitat`**: for each of your nearby companions, it gi
 - **The Tornado**: when several monsters are grouped near you, he spins above them. The monsters are struck (2 ❤), lifted into the air, then fall back down and take fall damage. 15-second cooldown.
 - He **never** attacks a player, a villager or a tamed creature.
 - **Stay** (in the Petdex): he waits for you and stops attacking.
-- **His environment**: he likes **mountains and the open sky** (peaks, slopes, meadows, windswept hills, or above height 90 under open sky); he fears **being underground** (a ceiling above him, except leaves, wood or glass, or a cave): half-strength hits, no knockback, and no Tornado.
+- **His environment**: he likes **mountains and the open sky** (peaks, slopes, meadows, windswept hills, or above height 90 under open sky); he fears **being underground** (a ceiling above him, even a plank one, or a cave; leaves, logs and glass don't count): half-strength hits, no knockback, and no Tornado.
 - **Feeding him**: raw chicken or raw rabbit (+2 ❤); cooked chicken or cooked rabbit (+4 ❤); BOOST: golden carrot (§4).
 - **Getting him**: the **Griffin Egg** (§10), used in hand.
 
@@ -132,6 +132,7 @@ Type **`/coriom_companions:habitat`**: for each of your nearby companions, it gi
 
 - **His chest**: tap him to open it. **27 slots**. **Only you** can open it.
 - **At rest**, he keeps what he carries. **If he dies**, he drops everything on the spot and comes back the next day, empty. Go and pick up your things.
+- **If you lose him**, he comes back to your Petdex, empty. Your things are still in the old Lugger, where you left him: go back to him, he leaves and drops them on the ground.
 - **Stay** / **Follow** are in the Petdex.
 - **His environment**: he likes **forests** (forests, jungles, bamboo, cherry groves); he fears **barren lands** (desert, badlands, mushroom island, the Deep Dark, the Nether): there, he **sulks** and stops following you. Send him to rest or bring him somewhere else with the Petdex.
 - **Feeding him**: bone meal (+2 ❤); an apple (+4 ❤); BOOST: golden apple (§4).

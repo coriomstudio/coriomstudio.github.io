@@ -10,7 +10,7 @@ alternate: /fr/pining-for-christmas/
 > The Christmas add-on by Coriom Studio, known in French as *Noël, ça sent le sapin*.
 > Everything it contains, how to get it in survival and how to use it: the season and the snow, trees, the Advent Calendar, gifts, Santa, creatures, companions, the two bosses, items and every recipe.
 
-**Version covered**: 1.20.26 — guide updated on December 15, 2026
+**Version covered**: 1.20.26 — guide updated on December 18, 2026
 
 ---
 
@@ -120,7 +120,7 @@ Outside the calendar, Rummage may also come and snatch Christmas Candies (§8).
 - **A birthday gift** opens right away, even during Advent.
 - **The sender** can take their gift back, still wrapped, by hitting it while sneaking.
 - To unwrap your own gift, hold it and use it in the air (not on a block, where it gets placed): its window shows who it's for and what's inside; the **Unwrap the gift** button gives you back your items and your sheet of paper.
-- Beware: **Beanie Zombies** steal placed gifts (§8). Kill the thief to get the gift back, still wrapped; otherwise, Jingle brings it back the next day.
+- Beware: **Beanie Zombies** steal placed gifts (§8). Kill the thief to get the gift back, still wrapped; otherwise, Jingle brings it back the next day (a real-life day, not a game day).
 
 Three ways to give: under a tree, in the recipient's stocking, or by parcel with the Coriom Mail add-on (§17).
 
@@ -219,7 +219,7 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
 - It spawns at night like a zombie and burns in sunlight. It wears a random Christmas Sweater and beanie.
 - **It raids trees**: it heads for the closest decorated tree, pulls off a random decoration or grabs a placed gift, then runs off with it, avoiding players. It only steals when a player is around.
 - **Doors**: it scratches at a wooden door for 40 seconds, then breaks it open. Iron and copper doors hold.
-- **Fighting it**: snowballs hurt it, so snow golems make good tree guards. Killing it gives back what it carries, and a stolen gift stays wrapped. Nothing is lost: if it gets away, Jingle brings it back the next day — the gift to its spot under the tree, the decoration back on the tree; failing that, into the stocking, by the bed, or at your feet.
+- **Fighting it**: snowballs hurt it, so snow golems make good tree guards. Killing it gives back what it carries, and a stolen gift stays wrapped. Nothing is lost: if it gets away, Jingle brings it back the next day (a real-life day, not a game day) — the gift to its spot under the tree, the decoration back on the tree; failing that, into the stocking, by the bed, or at your feet.
 - **Drops**: 1 to 3 Christmas Candies, and a 5% chance of the sweater or beanie it wears.
 
 ### Frostlings
@@ -303,7 +303,7 @@ From December 8, at most twice per player per season, Rummage may pop up near a 
 
 - **Finding it**: once per player per season, from December 8, if there's a yeti lair close enough, a **lost Baby Yeti** may appear near you. It can't be hurt. It follows anyone holding a **snowball**: lead it back to its lair.
 - **The reward**: 2 Frozen Candies, and yetis leave you alone for the season, as long as you don't hit them.
-- **The next day**, the little one comes back to you and becomes your companion for good.
+- **The next day** (a real-life day, not a game day), the little one comes back to you and becomes your companion for good.
 - **Its button**:
   - "Dress" with a scarf or beanie in hand;
   - "Undress" while sneaking with an empty hand;
@@ -315,7 +315,7 @@ From December 8, at most twice per player per season, Rummage may pop up near a 
   - it sniffs out thieving zombies and yeti lairs, and growls in their direction.
 - **Its name**: *Baby Yeti* above its hearts, until you give it one with a name tag.
 - **Feeding it**: a Christmas Candy restores 2 hearts, a raw cod or salmon 4 hearts, and a Frozen Candy gives a **BOOST**: all its health back, and no harmful effects for 5 minutes. The **Ice Bowl** holds up to 8 servings: when hurt, it eats from it on its own.
-- **If it falls**, it comes back the next day, with its name, near your bed.
+- **If it falls**, it comes back the next day (a real-life day, not a game day), with its name, near your bed.
 
 ### The Mini Lich
 
@@ -328,7 +328,7 @@ From December 8, at most twice per player per season, Rummage may pop up near a 
 - **Ice and Shadow**: its ice spike slows monsters down and gives it back a little health. In the heat or in broad daylight, it is weakened; in the cold or in the dark, it slowly heals. Its name, *Mini Lich*, shows above its hearts until you give it one.
 - At night, snowflakes fall behind it.
 - **Feeding it**: a rotten flesh restores 2 hearts, a bone 4 hearts, and an Eternal Frost Crystal gives a **BOOST**: all its health back, and no harmful effects for 5 minutes. Falls and cold don't hurt it.
-- **If it falls**, it comes back the next day, with its name, near your bed.
+- **If it falls**, it comes back the next day (a real-life day, not a game day), with its name, near your bed.
 
 ### Stay or follow
 
@@ -593,6 +593,8 @@ B C B
 ```
 L = milk bucket · S = sugar · O = egg · B = wheat · C = cocoa beans
 
+You get the three empty buckets back.
+
 **Raw King Cake** (1)
 ```
 B B B
@@ -600,6 +602,8 @@ S O S
 B L B
 ```
 B = wheat · S = sugar · O = egg · L = milk bucket
+
+You get the empty bucket back.
 
 **King Cake**: cook the Raw King Cake in a furnace, a smoker or on a campfire (regular or soul).
 
@@ -722,7 +726,7 @@ N = snow block · L = white wool
 
 **For operators** (no cheats needed):
 - `/coriom_christmas:server_messages chat|screen|both`: the server's default message display.
-- `/coriom_christmas:date`: shows the calendar date. With a date (`YYYY-MM-DD`), freezes it for testing; `nightly` moves it forward one day each night; `real` goes back to the real date; `"utc-5"` (or another offset, always in quotes: `"utc+1"`, `"utc+5:30"`) sets the calendar's time zone; `server` goes back to the server's clock, which is UTC.
+- `/coriom_christmas:date`: shows the calendar date. With a date (`YYYY-MM-DD`), freezes it for testing; `nightly` moves it forward one day each night; `real` goes back to the real date; `"utc-5"` (or another offset, in quotes whenever it has a sign: `"utc+1"`, `"utc+5:30"`; with no sign, `utc1` means +1) sets the calendar's time zone; `server` goes back to the server's clock, which is UTC.
 - `/coriom_christmas:meteo neige|tempete|stop`: starts a snowfall (`neige`) or a storm (`tempete`), or stops it.
 - `/coriom_christmas:cadeaux`: lists the gifts never opened and where they are known to be; with a number, puts that gift back in your hand. The first copy opened empties the other: no item is ever duplicated.
 - `/coriom_christmas:gourmand`: brings Nibbles right away, for 5 minutes.

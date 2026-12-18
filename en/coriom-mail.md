@@ -10,7 +10,7 @@ alternate: /fr/coriom-mail/
 > The mail add-on by Coriom Studio, known in French as *Courrier*.
 > What you need to know to play with it: craft and place your mailbox, write, post and read a letter, send a parcel, and let Stampy, the carrier pigeon, carry your mail.
 
-**Version covered**: 1.10.6 — guide updated on December 15, 2026
+**Version covered**: 1.10.6 — guide updated on December 18, 2026
 
 ---
 
@@ -37,7 +37,7 @@ M C M
 
 Each wood type and each kind of bricks makes its own mailbox, in its own colour.
 
-**Your first mailbox comes with a letter from the mail carrier**: its flag goes up as soon as you place it. Open it, everything is explained inside.
+**Your first mailbox comes with a letter from the Postman**: its flag goes up as soon as you place it. Open it, everything is explained inside.
 
 **It is yours when you place it.** You can craft one for someone else: it becomes theirs when they place it at their home. Only its owner can remove it.
 
@@ -49,7 +49,7 @@ Each wood type and each kind of bricks makes its own mailbox, in its own colour.
 
 ## 2. Writing a letter
 
-1. Craft **Letter Paper** at a crafting table: Paper, a Feather and an Ink Sac (or a Glow Ink Sac).
+1. Craft **Letter Paper** at a crafting table: Paper, a Feather and an Ink Sac (or a Glow Ink Sac): you get three sheets.
 2. Letter Paper in hand, **tap the air**: the "Write a letter" window opens.
 3. Choose who you are writing to, give your letter a subject, then write it in the big **Letter** box: **Enter starts a new line**, for paragraphs.
 4. Your signature is already filled in with your name; you can change it.
@@ -96,15 +96,15 @@ Stampy carries your mail to your mailbox and goes to collect it for you.
 
 **When mail arrives for you**, Stampy coos if he is near you.
 
-**He refuses to leave**, and says so, when you have no mailbox in this dimension, when nothing is waiting in your mailbox, and underground: in a cave, he won't fly off. A letter that has already been read cannot be posted: only a sealed letter or a tied parcel goes.
+**He refuses to leave**, and says so, when you have no mailbox in this dimension, when nothing is waiting in your mailbox, and underground: in a cave, or under a roof (except leaves, logs or glass), he won't fly off. Step out under the open sky. A letter that has already been read cannot be posted: only a sealed letter or a tied parcel goes.
 
 **He only obeys you.** Another player who taps him is told that this pigeon isn't theirs.
 
 **What he eats**: Seeds (Wheat, Pumpkin, Melon or Beetroot Seeds) give him back 2 hearts, Bread 4 hearts. A **Glistering Melon Slice** gives him back all his health, with a 5-minute BOOST.
 
-**If he falls**, he comes back the next day near your bed, or near you. No need for a new egg.
+**If he falls**, he comes back the next day (a real-life day, not a game day) near your bed, or near you. No need for a new egg.
 
-**With the Coriom Companions add-on**, Stampy joins the Companion Journal: that is where you tell him to **Stay** here or **Follow** you, and while he is on an errand, the journal shows him "On an errand". His dovecote also becomes his home (§6).
+**With the Coriom Companions add-on**, Stampy joins the **Petdex**: that is where you tell him to **Stay** here or **Follow** you, and while he is on an errand, the Petdex shows him "On an errand, back soon". His dovecote also becomes his home (§6).
 
 ## 6. Dovecotes
 
@@ -129,7 +129,7 @@ Its recipe appears in the recipe book once you have **Letter Paper**.
 
 **Your first dovecote gives you Stampy's egg** when you place it (§5).
 
-**Lost the egg, and you have no pigeon?** Tap a dovecote with seeds in hand: it gives you an egg, for one seed. If you already have your pigeon, or its egg, it tells you so and keeps its seeds.
+**Lost the egg, and you have no pigeon?** Tap a dovecote with seeds in hand: it gives you an egg, for one seed. If you already have your pigeon, or its egg, it tells you so, and you keep your seeds.
 
 **With the Coriom Companions add-on**, the dovecote is a **companion home**: Stampy can be linked to it, rest and sleep there, like the other Air companions. Without that add-on, the dovecote only gives the egg.
 
@@ -143,4 +143,4 @@ Sometimes letters arrive that no player wrote: the world's other add-ons are wri
 
 ## 9. In French
 
-On a phone or tablet set to French, Coriom Mail speaks French: the names ("Papier à lettre", "Boîte aux lettres en chêne", "Colis"), the windows, the messages, the mail carrier's letter. On a device set to English, nothing changes. What you write stays as you wrote it. A letter takes the name in the language of the device that holds it; a book of letters, the language of the device that copies the letter into it.
+On a phone or tablet set to French, Coriom Mail speaks French: the names ("Papier à lettre", "Boîte aux lettres en chêne", "Colis"), the windows, the messages, the Postman's letter. On a device set to any other language, it speaks English. What you write stays as you wrote it. A letter is named in the language of the device of the player who receives it; a book of letters, in the language of the device that copies the letter into it.
