@@ -1,13 +1,15 @@
 ---
 layout: default
-title: "Guide du joueur — Halloween en famille"
+title: "Halloween, ça fiche la ci-trouille ! — Guide du joueur"
 lang: fr
 permalink: /fr/halloween/
 alternate: /en/halloween/
 ---
-# Guide du joueur — Halloween en famille
+# Halloween, ça fiche la ci-trouille ! — Guide du joueur
 
-**Version décrite** : 1.20.7 — guide mis à jour le 6 décembre 2026
+> L'add-on d'Halloween de Coriom Studio, publié en anglais sous le nom *Halloween: Jack O' Frights*.
+
+**Version décrite** : 1.22.11 — guide mis à jour le 18 décembre 2026
 
 > Ce qu'on trouve dans l'add-on Halloween, comment l'obtenir en survie et comment s'en servir : créatures, vampire, balai volant, ail, cimetière, cercueils, toutes les recettes, l'événement de fin du Cavalier Sans Tête, les compagnons et leur mini crypte.
 
@@ -16,10 +18,10 @@ alternate: /en/halloween/
 ## 1. Pour commencer
 
 - **La saison d'Halloween** va du 1er octobre au 7 novembre, une semaine après le 31 octobre. Les créatures d'Halloween n'apparaissent que pendant la saison ; les objets et les blocs se fabriquent toute l'année. Un opérateur peut changer ce réglage (§10).
-- **La musique** des options doit être activée pour entendre les musiques du cimetière et du vampire.
+- **La musique** des options doit être activée pour entendre les musiques du cimetière et du vampire. Elles ne jouent que pendant la saison.
 - **Les bonbons** réservent des surprises (§11).
 - **Les compagnons** : cinq compagnons d'Halloween à gagner, qui te suivent partout (§13), et une niche pour ceux de l'Ombre, la mini crypte (§14).
-- **Les lettres du fossoyeur** : si le Courrier est installé, il écrit à chaque joueur au début de la saison, avant l'événement de fin, puis une dernière fois fin novembre. Chaque lettre arrive une fois par an, dans la boîte aux lettres.
+- **Les lettres du fossoyeur** : si le Courrier est installé, il écrit à chaque joueur au début de la saison, avant l'événement de fin, puis une dernière fois quand la saison est finie, à partir du 8 novembre. Chaque lettre arrive une fois par an, dans la boîte aux lettres.
 
 ## 2. Les créatures
 
@@ -418,21 +420,23 @@ Sa barre de vie garde ses trois tiers, mais chaque phase est plus dure, et **son
 
 ## 13. Les compagnons
 
-Cinq compagnons d'Halloween s'attachent à un joueur et le suivent partout. Chacun a son rôle (combat, soutien ou utilitaire) et son élément : le feu, l'air, ou l'**ombre**, qui aime la nuit et l'obscurité et craint le plein jour. Les compagnons de combat ne s'en prennent qu'aux monstres, jamais à un joueur, un villageois, un enderman ou un piglin.
+Cinq compagnons d'Halloween s'attachent à un joueur et le suivent partout. Chacun a son rôle (combat, soutien ou utilitaire) et son élément : le feu, l'air, ou l'**ombre**, qui aime la nuit et l'obscurité et craint le plein jour. Les compagnons de combat ne s'en prennent qu'aux monstres, jamais à un joueur, un villageois, un enderman ou un piglin. Le feu aime la chaleur et craint le froid : dans la neige, Pumpky frappe moins fort et n'enflamme plus. L'air aime les hauteurs et n'aime pas être sous terre.
 
 | Compagnon | Rôle | Comment l'avoir | Ce qu'il fait | Nourriture |
 |---|---|---|---|---|
-| **Pumpky**, la petite citrouille ardente | Combat · Feu | À ta première victoire en hard mode, tu reçois une braise vivante (§12) ; avec une citrouille d'Halloween, elle donne une citrouille ardente endormie (§8), à utiliser sur un bloc. | Il fonce sur les monstres à moins de 15 blocs, les frappe et les enflamme. C'est un **rempart** : les monstres s'en prennent à lui, il encaisse moins de dégâts, et qui le frappe prend feu. Il éclaire un peu autour de lui ; blessé, il se calcine. | Braise du cavalier ; charbon ou charbon de bois, un peu. |
-| **Draculito**, le mini Dracula | Combat · Ombre | Le vampire lâche parfois un Draculito endormi, un petit cercueil (§9) ; l'utiliser sur un bloc. | Il se change en chauve-souris, pique sur un monstre qu'il voit à moins de 15 blocs, le mord (la morsure le soigne) et revient près de toi. En plein jour, il reste en chauve-souris et tourne autour de toi sans combattre. | Fiole de sang. |
-| **Bouh**, le petit fantôme | Soutien · Ombre | Le fantôme turquoise (§2), un bonbon en main : son bouton « Apprivoiser ». Bouh naît blanc, ou bleu plus rarement. | Quand un monstre arrive à moins de 6 blocs de toi, il fait « Bouh ! » : tu deviens **invisible** 8 secondes et les monstres autour reculent. Il recommence 20 secondes plus tard. En plein jour, il ne te cache plus. | Bonbon. |
-| **Chandelle**, le candélabre vivant | Utilitaire · Feu | Un candélabre hanté posé (§2), une braise du cavalier en main : son bouton « Réveiller ». Elle garde la couleur du candélabre. | Elle **t'éclaire** partout où elle te suit. Dans le noir, elle prend son visage méchant et ricane. | Braise du cavalier. |
-| **Looty**, le balai enchanté | Utilitaire · Air | Une sorcière tuée par un joueur lâche parfois un balai endormi (§9) ; l'utiliser sur un bloc. | Il **ramasse pour toi** les objets qui traînent à moins de 10 blocs : il tourne sur lui-même, devient un petit balai volant, file chercher l'objet et te le rapporte. | Poudre volante. |
+| **Pumpky**, la petite citrouille ardente | Combat · Feu | À ta première victoire en hard mode, tu reçois une braise vivante (§12) ; avec une citrouille d'Halloween, elle donne une citrouille ardente endormie (§8), à utiliser sur un bloc. | Il fonce sur les monstres à moins de 15 blocs, les frappe et les enflamme. C'est un **rempart** : les monstres s'en prennent à lui, il encaisse moins de dégâts, et qui le frappe prend feu. Il éclaire un peu autour de lui ; blessé, il se calcine. | Charbon ou charbon de bois (+2 ❤) ; tarte à la citrouille (+4 ❤). **Boost** : braise du cavalier. |
+| **Draculito**, le mini Dracula | Combat · Ombre | Le vampire lâche parfois un Draculito endormi, un petit cercueil (§9) ; l'utiliser sur un bloc. | Il se change en chauve-souris, pique sur un monstre qu'il voit à moins de 15 blocs, le mord (la morsure le soigne) et revient près de toi. En plein jour, il reste en chauve-souris et tourne autour de toi sans combattre. | Chair putréfiée (+2 ❤) ; bœuf cru (+4 ❤). **Boost** : fiole de sang. |
+| **Bouh**, le petit fantôme | Soutien · Ombre | Le fantôme turquoise (§2), un bonbon en main : son bouton « Apprivoiser ». Bouh naît blanc, ou bleu plus rarement. | Quand un monstre arrive à moins de 6 blocs de toi, il fait « Bouh ! » : tu deviens **invisible** 8 secondes et les monstres autour reculent. Il recommence 20 secondes plus tard. En plein jour, il ne te cache plus. | Bonbon (+2 ❤) ; baies lumineuses (+4 ❤). **Boost** : gâteau. |
+| **Chandelle**, le candélabre vivant | Utilitaire · Feu | Un candélabre hanté posé (§2), une braise du cavalier en main : son bouton « Réveiller ». Elle garde la couleur du candélabre. | Elle **t'éclaire** partout où elle te suit. Dans le noir, elle prend son visage méchant et ricane. | Torche (+2 ❤) ; rayon de miel (+4 ❤). **Boost** : bougie (de n'importe quelle couleur). |
+| **Looty**, le balai enchanté | Utilitaire · Air | Une sorcière tuée par un joueur lâche parfois un balai endormi (§9) ; l'utiliser sur un bloc. | Il **ramasse pour toi** les objets qui traînent à moins de 10 blocs : il tourne sur lui-même, devient un petit balai volant, file chercher l'objet et te le rapporte. | Bâton (+2 ❤) ; blé (+4 ❤). **Boost** : poudre volante. |
 
 - **Sa vie** s'affiche sous son nom. Pour le soigner, utilise sa nourriture sur lui.
-- **Tombé**, il revient le lendemain près de ton lit (le soir même s'il est lié à une mini crypte, §14).
+- **Son nom** : donne-lui le tien avec une étiquette. Il le garde, même s'il tombe et revient.
+- **Le boost** : donne-lui sa nourriture de boost : il retrouve toute sa vie et, pendant 5 minutes, plus rien ne l'atteint.
+- **Tombé**, il revient le lendemain, d'après la vraie date, près de ton lit (dès la tombée de la nuit dans le jeu s'il est lié à une mini crypte, §14).
 - **Un seul de chaque par joueur** : si tu as déjà ce compagnon, avec toi, au repos ou en attendant son retour, l'objet qui le fait naître reste dans ta main et un message te le dit.
 - **Le nœud de Bouh** (§8) : le nœud en main, son bouton « Habiller » ; un colorant en main, « Teindre » (seize couleurs) ; accroupi, la main vide, « Déshabiller ». Bouh garde la couleur de son nœud.
-- **Le carnet de Compagnons** : avec l'add-on Compagnons installé, le carnet montre tes compagnons, les fait rester sur place ou te suivre, les met au repos à leur niche et les rappelle.
+- **Le Petdex** : avec l'add-on Compagnons installé, le Petdex montre tes compagnons, les fait rester sur place ou te suivre, les met au repos à leur niche, les rappelle et les renomme.
 
 ## 14. La mini crypte
 
@@ -442,3 +446,4 @@ La mini crypte est la **niche des compagnons de l'Ombre** : Draculito, Bouh, et 
 - **Sa vie à la crypte** : un compagnon de l'Ombre y dort le jour et joue autour la nuit.
 - **La réserve d'ombre** : pendant qu'il dort à sa crypte, il se remplit d'ombre ; une journée complète la remplit. Une fois repris, il tient en plein jour jusqu'à **10 minutes** : Draculito garde sa forme et combat, Bouh continue de te cacher. Réserve vide, il craint de nouveau le soleil.
 - **Le retour au crépuscule** : tombé, un compagnon lié à une crypte en ressort le soir même, à la tombée de la nuit, au lieu d'attendre le lendemain.
+- **Le brouillard** : la nuit, une brume violette enveloppe la crypte.

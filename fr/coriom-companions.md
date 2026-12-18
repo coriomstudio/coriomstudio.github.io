@@ -10,7 +10,7 @@ alternate: /en/coriom-companions/
 > *Coriom Companions*, l'add-on de compagnons de Coriom Studio.
 > Le Petdex, les niches, Ploc, Zéphyr, Trimbale et les compagnons des autres add-ons du studio : ce qu'ils font et comment s'en servir.
 
-**Version décrite** : 1.5.8 — guide mis à jour le 17 décembre 2026
+**Version décrite** : 1.5.8 — guide mis à jour le 18 décembre 2026
 
 ---
 
@@ -105,7 +105,7 @@ Tape **`/coriom_companions:habitat`** : pour chacun de tes compagnons proches, e
 - **Ses gestes**, quand tu la touches :
   - **Soigner** : elle te soigne tout de suite s'il lui reste une charge. Pas si tu as toute ta vie, ni au chaud ;
   - **Remplir**, une fiole d'eau en main : elle reprend toutes ses charges.
-- **Toi en forme**, elle soigne ton compagnon le plus blessé, ou le joueur le plus blessé autour d'elle.
+- **Toi en forme**, elle soigne ton compagnon ou le joueur le plus blessé autour d'elle, s'il est sous la moitié de sa vie. Elle garde toujours sa dernière charge pour toi.
 - **Son milieu** : elle aime les biomes avec de l'eau (océans, rivières, plages, marais). La pluie, la fontaine ou une étendue d'eau dans un autre biome la rechargent uniquement. Elle craint **la chaleur** (désert, savane, badlands, tout le Nether). Au chaud et au sec, elle **s'évapore** : plus de recharge, et une charge de moins toutes les 30 secondes. Dans l'eau, sous la pluie ou avec une fiole, elle se remplit même au chaud.
 - **La nourrir** : algues séchées (+2 ❤) ; cabillaud ou saumon crus (+4 ❤) ; BOOST : cristaux de prismarine (§4).
 - **L'obtenir** : la **Fiole de Ploc** (§10), utilisée en main.
@@ -122,7 +122,7 @@ Tape **`/coriom_companions:habitat`** : pour chacun de tes compagnons proches, e
 - **La Tornade** : quand plusieurs monstres sont groupés près de toi, il tournoie au-dessus d'eux. Les monstres sont frappés (2 ❤), soulevés dans les airs, puis retombent et prennent des dégâts de chute. 15 secondes de recharge.
 - Il n'attaque **jamais** un joueur, un villageois ni une créature apprivoisée.
 - **Rester** (par le Petdex) : il t'attend et n'attaque plus.
-- **Son milieu** : il aime **la montagne et le grand air** (pics, pentes, prairies, collines venteuses, ou au-dessus de la hauteur 90 à ciel ouvert) ; il craint **le dessous de la terre** (un plafond au-dessus de lui, sauf feuilles, bois ou verre, ou une grotte) : coups deux fois moins forts, sans recul, et pas de Tornade.
+- **Son milieu** : il aime **la montagne et le grand air** (pics, pentes, prairies, collines venteuses, ou au-dessus de la hauteur 90 à ciel ouvert) ; il craint **le dessous de la terre** (un plafond au-dessus de lui, même en planches, ou une grotte ; les feuilles, les troncs et le verre ne comptent pas) : coups deux fois moins forts, sans recul, et pas de Tornade.
 - **Le nourrir** : poulet cru ou lapin cru (+2 ❤) ; poulet ou lapin cuit (+4 ❤) ; BOOST : carotte dorée (§4).
 - **L'obtenir** : l'**Œuf de griffon** (§10), utilisé en main.
 
@@ -132,6 +132,7 @@ Tape **`/coriom_companions:habitat`** : pour chacun de tes compagnons proches, e
 
 - **Son coffre** : touche-le pour l'ouvrir. **27 cases**. **Toi seul** peux l'ouvrir.
 - **Au repos**, il garde ce qu'il porte. **S'il meurt**, il lâche tout sur place et revient le lendemain, vide. Va récupérer tes affaires.
+- **Perdu de vue**, il revient dans le Petdex, vide. Ses affaires sont restées dans l'ancien Trimbale, là où tu l'as laissé : retourne le voir, il repart en les posant par terre.
 - **Rester** / **Suivre** se font par le Petdex.
 - **Son milieu** : il aime **la forêt** (forêts, jungles, bambous, cerisiers) ; il craint **les terres stériles** (désert, badlands, île aux champignons, les Abîmes (deep dark), le Nether) : il y **boude** et ne te suit plus. Mets-le au repos ou fais-le venir ailleurs avec le Petdex.
 - **Le nourrir** : poudre d'os (+2 ❤) ; pomme (+4 ❤) ; BOOST : pomme dorée (§4).

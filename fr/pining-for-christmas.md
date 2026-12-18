@@ -10,7 +10,7 @@ alternate: /en/pining-for-christmas/
 > L'add-on de Noël de Coriom Studio, publié en anglais sous le nom *Pining for Christmas*.
 > Tout ce qu'il contient, comment l'obtenir en survie et comment s'en servir : la saison et la neige, les sapins, le calendrier de l'Avent, les cadeaux, le Père Noël, les créatures, les compagnons, les deux boss, les objets et toutes les recettes.
 
-**Version décrite** : 1.20.26 — guide mis à jour le 15 décembre 2026
+**Version décrite** : 1.20.26 — guide mis à jour le 18 décembre 2026
 
 ---
 
@@ -120,7 +120,7 @@ Hors du calendrier, Farfouille peut aussi venir chiper des papillotes (§8).
 - **Un cadeau d'anniversaire** s'ouvre tout de suite, même pendant l'Avent.
 - **L'expéditeur** reprend son cadeau, toujours emballé, d'un coup en restant accroupi.
 - Pour défaire ton propre paquet, tiens-le en main et utilise-le dans le vide (pas sur un bloc, où il se pose) : sa fenêtre montre pour qui il est et ce qu'il contient ; le bouton **Défaire le paquet** te rend tes objets et ta feuille de papier.
-- Attention : les **zombies à bonnet** volent les cadeaux posés (§8). Tue le voleur pour récupérer le paquet, toujours fermé ; sinon, Grelot le rapporte le lendemain.
+- Attention : les **zombies à bonnet** volent les cadeaux posés (§8). Tue le voleur pour récupérer le paquet, toujours fermé ; sinon, Grelot le rapporte le lendemain (un vrai jour, pas un jour du jeu).
 
 Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou par colis avec l'add-on Coriom Mail (§17).
 
@@ -219,7 +219,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
 - Il apparaît la nuit, comme un zombie, et brûle au soleil. Il porte un pull de Noël et un bonnet au hasard.
 - **Il pille les sapins** : il vise le sapin décoré le plus proche, arrache une décoration au hasard ou prend un cadeau posé, puis s'enfuit avec, en évitant les joueurs. Il ne vole que lorsqu'un joueur est dans les parages.
 - **Les portes** : il gratte une porte en bois pendant 40 secondes, puis la force. Les portes en fer et en cuivre lui résistent.
-- **Le combattre** : les boules de neige le blessent, donc des golems de neige défendent bien un sapin. Le tuer rend ce qu'il porte, et un cadeau volé reste fermé. Rien n'est perdu : s'il s'échappe, Grelot rapporte le lendemain le paquet à sa place au pied du sapin, la décoration sur le sapin ; à défaut, dans la chaussette, près du lit ou à tes pieds.
+- **Le combattre** : les boules de neige le blessent, donc des golems de neige défendent bien un sapin. Le tuer rend ce qu'il porte, et un cadeau volé reste fermé. Rien n'est perdu : s'il s'échappe, Grelot rapporte le lendemain (un vrai jour, pas un jour du jeu) le paquet à sa place au pied du sapin, la décoration sur le sapin ; à défaut, dans la chaussette, près du lit ou à tes pieds.
 - **Butin** : 1 à 3 papillotes, et 5 % de chances d'avoir le pull ou le bonnet qu'il porte.
 
 ### Les Givrelins
@@ -301,9 +301,9 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
 
 ### Le petit yéti
 
-- **Le trouver** : une fois par joueur et par saison, à partir du 8 décembre, s'il y a une antre de yéti assez près, un **petit yéti perdu** peut apparaître près de toi. On ne peut pas le blesser. Il suit qui tient une **boule de neige** : ramène-le près de son antre.
+- **Le trouver** : une fois par joueur et par saison, à partir du 8 décembre, s'il y a un antre de yéti assez près, un **petit yéti perdu** peut apparaître près de toi. On ne peut pas le blesser. Il suit qui tient une **boule de neige** : ramène-le près de son antre.
 - **La récompense** : 2 papillotes gelées, et les yétis te laissent tranquille pour la saison, tant que tu ne les frappes pas.
-- **Le lendemain**, le petit revient vers toi et devient ton compagnon pour toujours.
+- **Le lendemain** (un vrai jour, pas un jour du jeu), le petit revient vers toi et devient ton compagnon pour toujours.
 - **Son bouton** :
   - « Habiller » avec une écharpe ou un bonnet en main ;
   - « Déshabiller », accroupi et main vide ;
@@ -315,7 +315,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
   - il flaire les zombies voleurs et les antres de yéti, et grogne dans leur direction.
 - **Son nom** : *Petit yéti* au-dessus de ses cœurs, tant que tu ne lui en donnes pas un avec une étiquette.
 - **Le nourrir** : une papillote rend 2 cœurs, un cabillaud ou un saumon cru 4 cœurs, et une papillote gelée donne un **BOOST** : toute sa vie, et plus aucun effet néfaste pendant 5 minutes. La **Gamelle de glace** garde jusqu'à 8 portions : blessé, il y mange tout seul.
-- **S'il tombe**, il revient le lendemain, avec son nom, près de ton lit.
+- **S'il tombe**, il revient le lendemain (un vrai jour, pas un jour du jeu), avec son nom, près de ton lit.
 
 ### La mini liche
 
@@ -328,7 +328,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
 - **Glace et Ombre** : son pic de glace ralentit les monstres et lui rend un peu de vie. À la chaleur ou en plein jour, elle est affaiblie ; au froid ou dans le noir, elle se soigne doucement. Son nom, *Mini liche*, s'affiche au-dessus de ses cœurs tant que tu ne lui en donnes pas un.
 - La nuit, des flocons tombent derrière elle.
 - **La nourrir** : une chair de zombie rend 2 cœurs, un os 4 cœurs, et un cristal de givre éternel donne un **BOOST** : toute sa vie, et plus aucun effet néfaste pendant 5 minutes. Ni les chutes ni le froid ne la blessent.
-- **Si elle tombe**, elle revient le lendemain, avec son nom, près de ton lit.
+- **Si elle tombe**, elle revient le lendemain (un vrai jour, pas un jour du jeu), avec son nom, près de ton lit.
 
 ### Rester ou suivre
 
@@ -593,6 +593,8 @@ B C B
 ```
 L = seau de lait · S = sucre · O = œuf · B = blé · C = fèves de cacao
 
+Les trois seaux vides te reviennent.
+
 **Galette des rois crue** (1)
 ```
 B B B
@@ -600,6 +602,8 @@ S O S
 B L B
 ```
 B = blé · S = sucre · O = œuf · L = seau de lait
+
+Le seau vide te revient.
 
 **Galette des rois** : cuis la galette crue au four, au fumoir ou sur un feu de camp (normal ou des âmes).
 
@@ -722,7 +726,7 @@ N = bloc de neige · L = laine blanche
 
 **Pour les opérateurs** (sans activer les triches) :
 - `/coriom_christmas:server_messages chat|screen|both` : l'affichage des messages par défaut du serveur.
-- `/coriom_christmas:date` : affiche la date du calendrier. Avec une date (`AAAA-MM-JJ`), la fige pour un essai ; `nightly` la fait avancer d'un jour à chaque nuit ; `real` revient à la vraie date ; `"utc-5"` (ou un autre décalage, toujours entre guillemets : `"utc+1"`, `"utc+5:30"`) règle l'heure du calendrier ; `server` revient à l'heure du serveur, l'heure UTC.
+- `/coriom_christmas:date` : affiche la date du calendrier. Avec une date (`AAAA-MM-JJ`), la fige pour un essai ; `nightly` la fait avancer d'un jour à chaque nuit ; `real` revient à la vraie date ; `"utc-5"` (ou un autre décalage, entre guillemets dès qu'il a un signe : `"utc+1"`, `"utc+5:30"` ; sans signe, `utc1` vaut +1) règle l'heure du calendrier ; `server` revient à l'heure du serveur, l'heure UTC.
 - `/coriom_christmas:meteo neige|tempete|stop` : lance une chute de neige ou une tempête, ou l'arrête.
 - `/coriom_christmas:cadeaux` : liste les cadeaux jamais ouverts et où on les sait ; avec un numéro, remet ce paquet en main. Le premier paquet ouvert vide l'autre : aucun objet en double.
 - `/coriom_christmas:gourmand` : fait venir Gourmand tout de suite, pour 5 minutes.

@@ -10,7 +10,7 @@ alternate: /en/coriom-mail/
 > L'add-on Courrier de Coriom Studio, publié sous le nom *Coriom Mail*.
 > Ce qu'il faut savoir pour jouer avec : fabriquer et poser sa boîte aux lettres, écrire, poster et lire une lettre, envoyer un colis, faire porter son courrier par Stampy, le pigeon voyageur.
 
-**Version décrite** : 1.10.6 — guide mis à jour le 15 décembre 2026
+**Version décrite** : 1.10.6 — guide mis à jour le 18 décembre 2026
 
 ---
 
@@ -49,7 +49,7 @@ Chaque essence de bois et chaque sorte de briques donne sa propre boîte, à sa 
 
 ## 2. Écrire une lettre
 
-1. Fabrique du **papier à lettre** à l'établi : du papier, une plume et une poche d'encre (ou d'encre luminescente).
+1. Fabrique du **papier à lettre** à l'établi : du papier, une plume et une poche d'encre (ou d'encre luminescente) : tu en obtiens trois feuilles.
 2. Papier en main, **tape dans le vide** : la fenêtre « Écrire une lettre » s'ouvre.
 3. Choisis à qui tu écris, donne un objet à ta lettre, puis écris-la dans la grande case **Lettre** : **Entrée va à la ligne**, pour faire des paragraphes.
 4. Ta signature est déjà remplie avec ton nom ; tu peux la changer.
@@ -96,15 +96,15 @@ Stampy porte ton courrier à ta boîte et va le relever pour toi.
 
 **Quand du courrier arrive pour toi**, Stampy roucoule s'il est près de toi.
 
-**Il refuse de partir**, et le dit, quand tu n'as aucune boîte aux lettres dans cette dimension, quand rien ne t'attend dans ta boîte, et sous terre : dans une grotte, il ne s'envole pas. Une lettre déjà lue ne se poste pas : seul un envoi cacheté ou ficelé part.
+**Il refuse de partir**, et le dit, quand tu n'as aucune boîte aux lettres dans cette dimension, quand rien ne t'attend dans ta boîte, et sous terre : dans une grotte, ou sous un toit (sauf un toit de feuilles, de bûches ou de verre), il ne s'envole pas. Sors à ciel ouvert. Une lettre déjà lue ne se poste pas : seul un envoi cacheté ou ficelé part.
 
 **Il n'obéit qu'à toi.** Un autre joueur qui le tape s'entend dire que ce pigeon n'est pas à lui.
 
 **Ce qu'il mange** : les graines (de blé, de citrouille, de pastèque ou de betterave) lui rendent 2 cœurs, le pain 4 cœurs. Une **tranche de pastèque scintillante** lui rend toute sa vie, avec un BOOST de 5 minutes.
 
-**S'il tombe**, il revient le lendemain près de ton lit, ou près de toi. Pas besoin d'un nouvel œuf.
+**S'il tombe**, il revient le lendemain (un vrai jour, pas un jour du jeu) près de ton lit, ou près de toi. Pas besoin d'un nouvel œuf.
 
-**Avec l'add-on Coriom Companions**, Stampy entre dans le carnet des compagnons : c'est là que tu lui dis de **rester** ici ou de te **suivre**, et pendant sa course, le carnet le montre « En course ». Son pigeonnier devient aussi sa niche (§6).
+**Avec l'add-on Coriom Companions**, Stampy entre dans le **Petdex** : c'est là que tu lui dis de **rester** ici ou de te **suivre**, et pendant sa course, le Petdex le montre « En course, revient bientôt ». Son pigeonnier devient aussi sa niche (§6).
 
 ## 6. Les pigeonniers
 
@@ -129,7 +129,7 @@ Sa recette apparaît dans le livre de recettes quand tu as du **papier à lettre
 
 **Ton premier pigeonnier te donne l'œuf de Stampy** quand tu le poses (§5).
 
-**Tu as perdu l'œuf, et tu n'as pas de pigeon ?** Tape un pigeonnier avec des graines en main : il te rend un œuf, contre une graine. Si tu as déjà ton pigeon, ou son œuf, il te le dit et garde ses graines.
+**Tu as perdu l'œuf, et tu n'as pas de pigeon ?** Tape un pigeonnier avec des graines en main : il te rend un œuf, contre une graine. Si tu as déjà ton pigeon, ou son œuf, il te le dit, et tu gardes tes graines.
 
 **Avec l'add-on Coriom Companions**, le pigeonnier est une **niche** : Stampy peut y être lié, s'y reposer et y dormir, comme les autres compagnons de l'Air. Sans cet add-on, le pigeonnier donne seulement l'œuf.
 
@@ -143,4 +143,4 @@ Il arrive parfois des lettres qu'aucun joueur n'a écrites : ce sont les autres 
 
 ## 9. En anglais
 
-Sur un téléphone ou une tablette réglé en anglais, le Courrier parle anglais : les noms (« Letter Paper », « Oak Mailbox », « Parcel »), les fenêtres, les messages, la lettre du facteur. Sur un appareil en français, rien ne change. Ce que tu écris reste comme tu l'as écrit. Une lettre prend le nom de la langue de l'appareil qui la reçoit en main ; un livre d'archive, celle de l'appareil qui recopie la lettre.
+Sur un appareil réglé dans une autre langue que le français, le Courrier parle anglais : les noms (« Letter Paper », « Oak Mailbox », « Parcel »), les fenêtres, les messages, la lettre du facteur. Sur un appareil en français, rien ne change. Ce que tu écris reste comme tu l'as écrit. Une lettre prend le nom de la langue de l'appareil qui la reçoit en main ; un livre d'archive, celle de l'appareil qui recopie la lettre.
