@@ -10,7 +10,7 @@ alternate: /fr/pining-for-christmas/
 > The Christmas add-on by Coriom Studio, known in French as *Noël, ça sent le sapin*.
 > Everything it contains, how to get it in survival and how to use it: the season and the snow, trees, the Advent Calendar, gifts, Santa, creatures, companions, the two bosses, items and every recipe.
 
-**Version covered**: 1.20.26 — guide updated on December 18, 2026
+**Version covered**: 1.20.37 — guide updated on December 24, 2026
 
 ---
 
@@ -149,7 +149,7 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
   - a Snow Globe and treats;
   - a Sleigh;
   - a Christmas Sweater, its matching beanie and treats;
-  - a surprise: 5 diamonds, the Christmas Star Music Disc, a basket or a reindeer egg.
+  - a surprise: a block of diamond, the Christmas Star Music Disc with some treats, a well-filled basket (treats, frozen candies and an Eternal Frost Crystal for your companions) or the egg of the **Starry Night Reindeer**.
 - The letter opens like a **greeting card**, with holly and a golden star. Once confirmed, it becomes the **Sealed Letter to Santa**.
 
 ### Sending it
@@ -159,7 +159,9 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
 
 ### Santa's visit
 
-- He comes on the **first in-game night of December 24**, or from midnight on the 25th. A player who was away sees him on their first visit, until January 6.
+- He comes during the night of December 24 to 25: on the **first in-game night from 6 p.m. on the 24th**, or from midnight on the 25th. A player who was away sees him on their first visit, until January 6.
+- That time follows the time zone set by an operator (§18). If none is set, he comes from 10 p.m. UTC on the 24th: 11 p.m. in Paris, 5 p.m. in New York, 2 p.m. in Los Angeles.
+- If he came too early on the 24th with an older version, he comes back once that evening. The present he already left stays yours; he doesn't leave a second one.
 - His sleigh, pulled by six reindeer, flies over you for 24 seconds. Players close to each other share the same sleigh.
 - He leaves your gift, in order of preference:
   1. under **your tree**, the one with your Christmas Star;
@@ -219,7 +221,7 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
 - It spawns at night like a zombie and burns in sunlight. It wears a random Christmas Sweater and beanie.
 - **It raids trees**: it heads for the closest decorated tree, pulls off a random decoration or grabs a placed gift, then runs off with it, avoiding players. It only steals when a player is around.
 - **Doors**: it scratches at a wooden door for 40 seconds, then breaks it open. Iron and copper doors hold.
-- **Fighting it**: snowballs hurt it, so snow golems make good tree guards. Killing it gives back what it carries, and a stolen gift stays wrapped. Nothing is lost: if it gets away, Jingle brings it back the next day (a real-life day, not a game day) — the gift to its spot under the tree, the decoration back on the tree; failing that, into the stocking, by the bed, or at your feet.
+- **Fighting it**: snowballs hurt it, so snow golems make good tree guards. If you kill it, it drops what it carries, and a stolen gift stays wrapped. Nothing is lost: if it gets away or dies some other way (golem, companion, sunlight), Jingle brings it back the next day (a real-life day, not a game day) — the gift to its spot under the tree, the decoration back on the tree; failing that, into the stocking, by the bed, or at your feet.
 - **Drops**: 1 to 3 Christmas Candies, and a 5% chance of the sweater or beanie it wears.
 
 ### Frostlings
@@ -273,6 +275,7 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
 
 - Peaceful, with a sprig of holly on their brow, they live in herds of 2 to 4 in frozen biomes and cold taigas. They paw the ground now and then, and when tamed, saddled or harnessed.
 - **Taming**: with **apples**, a 1 in 3 chance per apple. It can be led on a lead.
+- **The Starry Night Reindeer**: midnight blue dotted with golden stars, with golden antlers and collar. It is never found in the wild: its egg comes from the surprise of the Letter to Santa. It is born already tamed by whoever places the egg.
 - **Riding**: tap a tamed reindeer with a vanilla **saddle** (the "Saddle" button), then mount it. It steers like a horse and climbs one-block steps. Sneak to get off. **Shears** remove the saddle.
 - **Drops**: 0 to 2 leather, and its saddle if it wore one.
 
@@ -310,7 +313,7 @@ From December 8, at most twice per player per season, Rummage may pop up near a 
   - otherwise "Play": a snowball fight without damage, a snowball to fetch for you, or a Tiny Snowman placed on the snow.
 - **Its powers**:
   - it throws snowballs at monsters and slows them down; in hot places (desert, savanna, badlands, Nether), it's weaker;
-  - **its army of Snow Soldiers**: when a monster comes close or one of you is hurt, it raises 3 Snow Soldiers from the ground that pelt the monster for 10 seconds. Monsters ignore them and nothing can hurt them;
+  - **its army of Snow Soldiers**: when a monster comes close in sight or hurts one of you, it raises 3 Snow Soldiers from the ground that pelt the monster for 10 seconds. Monsters ignore them and nothing can hurt them;
   - it fetches the snowballs you throw, sneezes snowflakes and sometimes builds a **Tiny Snowman**;
   - it sniffs out thieving zombies and yeti lairs, and growls in their direction.
 - **Its name**: *Baby Yeti* above its hearts, until you give it one with a name tag.
@@ -387,7 +390,7 @@ With the Coriom Companions add-on, the Baby Yeti and the Mini Lich join the **Co
 ### Phase 3: the lich and its heart
 
 - Without his armor, he shows his true face: a lich, whose **heart beats inside a cage of ribs**. While the ribs are closed, nothing hurts it.
-- **Its breath**: it stops, growls, a ring of frost forms in front of its mouth and a blue cone appears on the ground. **Get out of the cone**: the breath hurts and slows you down heavily.
+- **Its breath**: it stops, growls, a ring of frost forms in front of its mouth and a blue cone appears on the ground. **Get out of the cone**: the breath hurts and slows you down heavily. Don't rely on your shield: if you keep your guard up inside the cone, the ice traps you and frost jams your shield for a while. Your friends can break the ice to free you.
 - **Right after**, its cage opens for a few seconds: strike **its heart** from the front, or shoot an arrow into it.
 - Reinforcements keep coming.
 - **Heat Shards**: a Frostling or Living Snowball killed during the fight sometimes leaves a Heat Shard. Pick it up to regain health.
@@ -415,7 +418,8 @@ With the Coriom Companions add-on, the Baby Yeti and the Mini Lich join the **Co
 ### Rematch and hard mode
 
 - **4 Frost Heart Shards** at a crafting table make a new Frost Heart. Shards can only be found after the first victory of the season: in Jingle's gift, on some Frostlings and small Living Snowballs, more rarely on Snow Spirits, or from Nibbles. They melt out of season (January 7 to November 30); the heart itself never melts.
-- **After a first victory in the winter**, every rematch is played in **hard mode**:
+- **After a first victory in the winter**, in this world, placing a Frost Heart opens a window: **Normal** or **Hard**. The fight starts when you choose. Close the window: nothing happens and you keep your heart. Before that victory, the fight is always in normal mode.
+- In **hard mode**:
   - he has one and a half times more health, his spikes target two players and his breath blinds;
   - **phase 1**: spirits are more numerous and faster, and a lit lantern eventually frosts over. When it starts cracking, rekindle it with fire;
   - **phase 2, the frost pavise**: from the front, he blocks every blow, even near a lantern, and slows down whoever hits him in melee. Strike him from the side or from behind. Fire still gets through: one player keeps his attention with the Battle Torch while the others go around him;
@@ -663,7 +667,7 @@ I = packed ice
 N G N
 N N N
 ```
-N = snow block · G = packed ice
+N = snow block · G = packed ice or snow bricks
 
 **Snow Bed** (1)
 ```
@@ -727,14 +731,14 @@ N = snow block · L = white wool
 **For operators** (no cheats needed):
 - `/coriom_christmas:server_messages chat|screen|both`: the server's default message display.
 - `/coriom_christmas:date`: shows the calendar date. With a date (`YYYY-MM-DD`), freezes it for testing; `nightly` moves it forward one day each night; `real` goes back to the real date; `"utc-5"` (or another offset, in quotes whenever it has a sign: `"utc+1"`, `"utc+5:30"`; with no sign, `utc1` means +1) sets the calendar's time zone; `server` goes back to the server's clock, which is UTC.
-- `/coriom_christmas:meteo neige|tempete|stop`: starts a snowfall (`neige`) or a storm (`tempete`), or stops it.
-- `/coriom_christmas:cadeaux`: lists the gifts never opened and where they are known to be; with a number, puts that gift back in your hand. The first copy opened empties the other: no item is ever duplicated.
-- `/coriom_christmas:gourmand`: brings Nibbles right away, for 5 minutes.
-- `/coriom_christmas:fouettard`: brings Père Fouettard right away, without a letter.
-- `/coriom_christmas:roi_givre [1|2|3]`: starts a Frost King fight right away, optionally at the given phase.
-- `/coriom_christmas:roi_givre_vies [1-9|0]`: lives per player for the next fights (`0` goes back to the normal setting).
-- `/coriom_christmas:roi_givre_difficile arme|desarme|etat`: `arme` makes the next Frost Heart placed start a hard-mode fight; `desarme` cancels it; `etat` shows the current setting.
-- `/coriom_christmas:reinit gourmand|calendrier|tout|objets`: clears the season's memory (Nibbles, the calendar, or everything). `objets` removes the Christmas blocks and creatures placed around players, without giving anything back.
+- `/coriom_christmas:snowfall snow|storm|stop`: starts a snowfall (`snow`) or a storm (`storm`), or stops it.
+- `/coriom_christmas:gifts`: lists the gifts never opened and where they are known to be; with a number, puts that gift back in your hand. The first copy opened empties the other: no item is ever duplicated.
+- `/coriom_christmas:nibbles`: brings Nibbles right away, for 5 minutes.
+- `/coriom_christmas:pere_fouettard`: brings Père Fouettard right away, without a letter.
+- `/coriom_christmas:frost_king [1|2|3] [normal|hard]`: starts a Frost King fight right away, optionally at the given phase and in the given mode (`1 hard`: hard from the start; without a mode, normal).
+- `/coriom_christmas:frost_king_lives [1-9|0]`: lives per player for the next fights (`0` goes back to the normal setting).
+- `/coriom_christmas:frost_king_hard arm|disarm|status`: `arm` makes the next Frost Heart placed start a hard-mode fight, without the window; `disarm` cancels it; `status` shows the current setting.
+- `/coriom_christmas:reset nibbles|calendar|all|items`: clears the season's memory (Nibbles, the calendar, or everything). `items` removes the Christmas blocks and creatures placed around players, without giving anything back.
 
 ---
 

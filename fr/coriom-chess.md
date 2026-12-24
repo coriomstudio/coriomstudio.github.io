@@ -7,11 +7,13 @@ alternate: /en/coriom-chess/
 ---
 # L'Échiquier (Coriom Chess) — guide du joueur
 
-**Version décrite** : 0.16.10 — guide mis à jour le 18 décembre 2026
+**Version décrite** : 1.0.0 — guide mis à jour le 20 décembre 2026
 
 Tout ce qu'il faut savoir pour jouer aux échecs avec L'Échiquier : fabriquer le pupitre, construire l'échiquier dalle par dalle, poser les pièces géantes, les éveiller et jouer, à deux ou contre le bot ; choisir ses couleurs et son style ; gagner les hauts faits.
 
 Sur un appareil qui a peu de mémoire, le jeu prend de lui-même des textures plus légères : les pièces y sont un peu moins fines.
+
+D'autres styles, couleurs, ornements et habillages arrivent avec les mises à jour.
 
 ## 1. Le pupitre, d'abord
 
@@ -21,17 +23,47 @@ Tout passe par lui : pose-le à côté de l'endroit où tu veux ton échiquier (
 
 Un pupitre neuf commence en style **Tournoi** et en modèle **Forêt**. Si une explosion emporte ton pupitre, poses-en un autre **à la même place** : il retrouve les statues, les couleurs, le style et la partie en cours.
 
+### Le menu du pupitre
+
+Dans chaque fenêtre, le premier bouton est **Retour** : il ramène à la fenêtre d'avant.
+
+**Quand l'échiquier dort**, les boutons sont dans l'ordre où l'on s'en sert :
+
+| Bouton | Ce qu'il ouvre |
+|---|---|
+| **Éveiller l'échiquier** | Lance la partie (§4). |
+| **Pièces : installer, ranger** | Ce que ton monde a fabriqué pour chaque camp, puis **Installer les pièces**, **Ranger les statues** et l'**Atelier** (§3). |
+| **Apparence** | **Couleurs**, **Style** et **Habillage des fenêtres** (§2). |
+| **Atelier** | Fabrique les dalles et les pièces (§3). |
+| **Hauts faits** | Ceux que tu as, ceux qui restent et ce qu'ils débloquent (§7). |
+
+**Pendant une partie** :
+
+| Bouton | Ce qu'il fait |
+|---|---|
+| **Vue du dessus**, **Vue de trois quarts** | Regarder et jouer d'en haut (§6). Ouvert à tous, joueurs et spectateurs. |
+| **Prendre les Blancs**, **Prendre les Noirs** | Prendre un camp libre (§5). |
+| **Jouer contre le bot** | Quand tu tiens un seul camp et que l'autre est libre (§5). |
+| **Proposer la nulle**, **Abandonner**, **Laisser ma place** | Pour les joueurs de la partie. Face à une nulle proposée : **Accepter la nulle** ou **Refuser la nulle**. |
+| **Remettre les pièces en place** | Replace les statues sur leur case si l'une a été déplacée. |
+| **Nouvelle partie**, **Endormir l'échiquier** | Une fois la partie finie. **Endormir** est aussi là avant le premier coup. |
+| **Hauts faits**, **Habillage des fenêtres** | Comme au repos ; pendant une partie, l'habillage reste au menu. |
+
 ## 2. Choisir ses couleurs et son style
 
-Au pupitre, **Couleurs** :
+Au pupitre, **Apparence**, puis **Couleurs** :
 
-- **Modèles tout faits** : un échiquier complet d'un coup (une vingtaine, dont Forêt, Taille, Terre cuite, Bleu et blanc, Glacier, Redstone…). Si tu changes ensuite une couleur toi-même, le bouton dit **Sur mesure**.
-- **Pièces blanches**, **pièces noires** et **damier**, chacun à part : n'importe quel matériau des deux côtés, rouge contre bleu si tu veux. Choisir les pièces blanches propose pour les noires leur couleur d'en face ; tu peux la changer. Deux couleurs qui se ressemblent trop sont grisées (« Trop proche de… ») : on ne les distinguerait pas sur le plateau.
-- **Ornements** : couronnes, orfrois et rouages, au choix **de leur matière** (ton sur ton ; le métal du matériau pour le style Mécanique), **dorés**, ou **croisés** (de la couleur du camp d'en face). Dorés et croisés se gagnent (§7). Croisés seulement si chaque camp garde sa couleur opposée de base ; sinon le choix est refusé.
+- **Modèles tout faits** : un échiquier complet d'un coup (dont Forêt, Pierre taillée, Terre cuite, Porcelaine, Piano…). Si tu changes ensuite une couleur toi-même, le bouton dit **Sur mesure**.
+- **Pièces blanches**, **pièces noires** et **damier**, chacun à part : n'importe quel matériau des deux côtés, rouge contre bleu si tu veux. Deux couleurs qui se ressemblent trop sont grisées (« Trop proche de… ») : on ne les distinguerait pas sur le plateau.
+- **Choisis les pièces blanches d'abord.** Les pièces noires prennent alors la couleur qui va avec (l'ardoise pour la diorite, par exemple), et le pupitre te le dit. Pour d'autres noires, choisis **Pièces noires** ensuite : choisir les noires ne touche pas aux blanches.
+- **Damier** : choisis la case claire, puis la case sombre.
+- **Ornements** : couronnes et orfrois, **de leur matière** (ton sur ton).
 
-**Style** : la forme des pièces. **Tournoi** (les pièces classiques), **Armée vivante** (des soldats de pierre en armure), **Mécanique** (des automates à rouages) et **Temple ancien** (des statues de temple usées, dont un pégase). Au départ, seul le Tournoi est ouvert : les autres se gagnent (§7).
+Dans **Apparence**, **Style** : la forme des pièces. **Tournoi** (les pièces classiques) et **Armée vivante** (des soldats de pierre en armure). Au départ, seul le Tournoi est ouvert : l'Armée vivante se gagne (§7).
 
-**Habillage des fenêtres** : l'habit des fenêtres de ton pupitre. **Noyer et or** au départ ; **Damier et ébène** et **Marbre et or** se gagnent (§7). Chaque joueur a le sien.
+**Noël** : deux armées complètes au lieu de pièces de pierre. Les Blancs sont le camp de Noël (Père Noël, Mère Noël, renne, soldat casse-noisette, sapin, lutins), les Noirs l'hiver du Roi Givre. Il s'ouvre en battant le Roi Givre dans notre add-on [Pining for Christmas](https://www.curseforge.com/minecraft-bedrock/addons/pining-for-christmas). Ses pièces gardent leurs couleurs : seul le damier se choisit.
+
+**Habillage des fenêtres** : l'habit des fenêtres de ton pupitre. **Noyer et or**. Chaque joueur a le sien.
 
 Tant que l'échiquier dort, changer le style change aussi les pièces déjà posées.
 
@@ -98,27 +130,16 @@ Les objets de ta barre attendent dans les cases vides de ton inventaire. En sort
 
 Au pupitre, **Hauts faits** : ceux que tu as obtenus, et les autres, grisés, avec ce qu'il faut faire. Un haut fait obtenu s'annonce à tous les joueurs proches. Les parties comptent contre le bot ou contre un autre joueur, pas seul contre toi-même ; les coups (roque, promotion…) comptent toujours. Une partie abandonnée avant que chaque camp ait joué 10 coups ne compte pour personne.
 
-Ouverts dès le départ : le style **Tournoi**, les ornements **de leur matière**, l'habillage **Noyer et or** et les matériaux bouleau, chêne noir, diorite, ardoise, grès et briques.
+Ouverts dès le départ : le style **Tournoi**, l'habillage **Noyer et or** et les matériaux bouleau, chêne noir, diorite, andésite, ardoise et briques.
 
 | Haut fait | Pour l'obtenir | Débloque |
 |---|---|---|
 | Première partie | Finir une partie | Calcite, tuf |
 | Première victoire | Gagner une partie | Style **Armée vivante** |
 | À l'abri | Roquer | Ivoire, roche noire |
-| Promu | Promouvoir un pion | Andésite, grès rouge |
+| Promu | Promouvoir un pion | Grès, grès rouge |
 | En passant | Prendre un pion en passant | Quartz, lapis-lazuli |
 | Premier pas | Battre le bot Débutant | Améthyste |
 | Petite pièce, grand effet | Mater avec un cavalier ou un fou | Cerisier, bois biscornu |
-| Ça se corse | Battre le bot Moyen | Style **Mécanique** |
-| Sa majesté en sécurité | Gagner sans perdre sa dame | Bois carmin |
-| En série | Battre 3 fois de suite le bot Moyen | Cuivre, cuivre oxydé |
 | Grand maître | Battre le bot Fort | — (pour la gloire) |
-| Habitué | Finir 10 parties | Neige, glace bleue |
-| Vétéran | Gagner 10 parties | Style **Temple ancien** |
-| Éclair | Mater en moins de 20 coups | Pierre lisse, redstone |
-| Couronnement | Promouvoir deux pions dans la même partie | Ornements **dorés** |
-| Fourchette royale | Attaquer roi et dame d'un seul coup de cavalier | Ornements **croisés** |
-| Remontada | Gagner après avoir eu au moins 3 points de retard (pion 1, cavalier ou fou 3, tour 5, dame 9) | Habillage **Damier et ébène** |
-| Grand nettoyage | Gagner en ne laissant que le roi adverse | Habillage **Marbre et or** |
-| Arc-en-ciel | Finir des parties en ayant joué, au fil des parties, avec des pièces de chaque couleur | — (pour la collection) |
-| Tous les terrains | Finir des parties en ayant joué, au fil des parties, sur un damier de chaque couleur | — (pour la collection) |
+| Vainqueur du Roi Givre | Vaincre le Roi Givre dans Pining for Christmas | Style **Noël** |

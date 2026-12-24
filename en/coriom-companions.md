@@ -10,7 +10,7 @@ alternate: /fr/coriom-companions/
 > *Coriom Companions*, the companion add-on by Coriom Studio.
 > The Petdex, kennels, Plip, Zephyr, Lugger and the companions of the studio's other add-ons: what they do and how to use them.
 
-**Version covered**: 1.5.8 — guide updated on December 18, 2026
+**Version covered**: 1.5.8 — guide updated on December 19, 2026
 
 ---
 
@@ -42,7 +42,7 @@ Use the Petdex in hand. At the top, your **collection**: "Collection: 5 / 14" an
 - **with you** ("With you: 1 / 3"): those following you;
 - **far from you**: those you left somewhere else, with their position;
 - **resting**: those resting in the Petdex, or "In its home" (§8);
-- **fallen**: those that died. Add-on companions come back the next day, near your bed. A wolf, cat or parrot that dies doesn't come back: it stays in this group for 24 hours, marked "Dead — won't come back";
+- **fallen**: those that died. Add-on companions come back the next day (a real-life day, not a game day), near your bed. A wolf, cat or parrot that dies doesn't come back: it stays in this group for 24 hours, marked "Dead — won't come back";
 - **not met yet**: the kinds you have never had, as silhouettes. Those from an add-on not released yet are marked "coming soon".
 
 Each button shows the portrait, number and name ("No. 001 · Plip"), role and element (§4), and health ("❤ 7/10"). Plip's also shows her heals ("Heals: 2 / 3").
@@ -131,7 +131,7 @@ Type **`/coriom_companions:habitat`**: for each of your nearby companions, it gi
 *Utility · Nature.* A wooden chest on legs that carries your things. 10 hearts.
 
 - **His chest**: tap him to open it. **27 slots**. **Only you** can open it.
-- **At rest**, he keeps what he carries. **If he dies**, he drops everything on the spot and comes back the next day, empty. Go and pick up your things.
+- **At rest**, he keeps what he carries. **If he dies**, he drops everything on the spot and comes back the next day (a real-life day), empty. Go and pick up your things.
 - **If you lose him**, he comes back to your Petdex, empty. Your things are still in the old Lugger, where you left him: go back to him, he leaves and drops them on the ground.
 - **Stay** / **Follow** are in the Petdex.
 - **His environment**: he likes **forests** (forests, jungles, bamboo, cherry groves); he fears **barren lands** (desert, badlands, mushroom island, the Deep Dark, the Nether): there, he **sulks** and stops following you. Send him to rest or bring him somewhere else with the Petdex.

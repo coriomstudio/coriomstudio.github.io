@@ -10,7 +10,7 @@ alternate: /en/coriom-companions/
 > *Coriom Companions*, l'add-on de compagnons de Coriom Studio.
 > Le Petdex, les niches, Ploc, Zéphyr, Trimbale et les compagnons des autres add-ons du studio : ce qu'ils font et comment s'en servir.
 
-**Version décrite** : 1.5.8 — guide mis à jour le 18 décembre 2026
+**Version décrite** : 1.5.8 — guide mis à jour le 19 décembre 2026
 
 ---
 
@@ -42,7 +42,7 @@ Utilise le Petdex en main. En haut, ta **collection** : « Collection : 5 / 14 �
 - **avec toi** (« Avec toi : 1 / 3 ») : ceux qui te suivent ;
 - **loin de toi** : ceux que tu as laissés ailleurs, avec leur position ;
 - **au repos** : ceux qui se reposent dans le Petdex, ou « À sa niche » (§8) ;
-- **tombés** : ceux qui sont morts. Les compagnons des add-ons reviennent le lendemain, près de ton lit. Un loup, un chat ou un perroquet mort ne revient pas : il reste 24 heures dans ce groupe, marqué « Mort — ne reviendra pas » ;
+- **tombés** : ceux qui sont morts. Les compagnons des add-ons reviennent le lendemain (un vrai jour, pas un jour du jeu), près de ton lit. Un loup, un chat ou un perroquet mort ne revient pas : il reste 24 heures dans ce groupe, marqué « Mort — ne reviendra pas » ;
 - **pas encore rencontrés** : les sortes que tu n'as jamais eues, en silhouette. Celles d'un add-on pas encore sorti sont marquées « disponible prochainement ».
 
 Chaque bouton montre le portrait, le numéro et le nom (« N° 001 · Ploc »), le rôle et l'élément (§4), et la vie (« ❤ 7/10 »). Celui de Ploc montre aussi ses soins (« Soins : 2 / 3 »).
@@ -131,7 +131,7 @@ Tape **`/coriom_companions:habitat`** : pour chacun de tes compagnons proches, e
 *Utilitaire · Nature.* Un coffre en bois à pattes qui porte tes affaires. 10 cœurs.
 
 - **Son coffre** : touche-le pour l'ouvrir. **27 cases**. **Toi seul** peux l'ouvrir.
-- **Au repos**, il garde ce qu'il porte. **S'il meurt**, il lâche tout sur place et revient le lendemain, vide. Va récupérer tes affaires.
+- **Au repos**, il garde ce qu'il porte. **S'il meurt**, il lâche tout sur place et revient le lendemain (un vrai jour), vide. Va récupérer tes affaires.
 - **Perdu de vue**, il revient dans le Petdex, vide. Ses affaires sont restées dans l'ancien Trimbale, là où tu l'as laissé : retourne le voir, il repart en les posant par terre.
 - **Rester** / **Suivre** se font par le Petdex.
 - **Son milieu** : il aime **la forêt** (forêts, jungles, bambous, cerisiers) ; il craint **les terres stériles** (désert, badlands, île aux champignons, les Abîmes (deep dark), le Nether) : il y **boude** et ne te suit plus. Mets-le au repos ou fais-le venir ailleurs avec le Petdex.

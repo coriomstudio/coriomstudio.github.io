@@ -7,11 +7,13 @@ alternate: /fr/coriom-chess/
 ---
 # Coriom Chess — Player Guide
 
-**Version covered**: 0.16.10 — guide updated on December 18, 2026
+**Version covered**: 1.0.0 — guide updated on December 20, 2026
 
 Everything you need to know to play chess with Coriom Chess: craft the lectern, build the board tile by tile, place the giant pieces, awaken them and play, with two players or against the bot; choose your colours and style; earn achievements.
 
 On a device with little memory, the game picks lighter textures by itself: the pieces look slightly less detailed there.
+
+More styles, colours, ornaments and window styles are coming with updates.
 
 ## 1. The lectern comes first
 
@@ -21,17 +23,47 @@ Everything goes through it: place it next to where you want your chessboard (it 
 
 A new lectern starts with the **Tournament** style and the **Forest** preset. If an explosion destroys your lectern, place another one **in the same spot**: it gets the statues, colours, style and current game back.
 
+### The lectern menu
+
+In every window, the first button is **Back**: it takes you to the previous window.
+
+**While the board is asleep**, the buttons come in the order you use them:
+
+| Button | What it opens |
+|---|---|
+| **Awaken the board** | Starts the game (§4). |
+| **Pieces: set up, pick up** | What your world has crafted for each side, then **Set up the pieces**, **Pick up the statues** and the **Workshop** (§3). |
+| **Look** | **Colours**, **Style** and **Window style** (§2). |
+| **Workshop** | Crafts tiles and pieces (§3). |
+| **Achievements** | The ones you have, the ones left, and what they unlock (§7). |
+
+**During a game**:
+
+| Button | What it does |
+|---|---|
+| **Top view**, **Three-quarter view** | Watch and play from above (§6). Open to everyone, players and spectators. |
+| **Play White**, **Play Black** | Take a free side (§5). |
+| **Play against the bot** | When you hold one side and the other is free (§5). |
+| **Offer a draw**, **Resign**, **Leave my seat** | For the players of the game. When a draw is offered: **Accept the draw** or **Decline the draw**. |
+| **Put the pieces back on their squares** | Puts the statues back on their squares if one has been moved. |
+| **New game**, **Put the board to sleep** | Once the game is over. **Put the board to sleep** is also there before the first move. |
+| **Achievements**, **Window style** | As when asleep; during a game, the window style stays in the menu. |
+
 ## 2. Choosing your colours and style
 
-At the lectern, **Colours**:
+At the lectern, **Look**, then **Colours**:
 
-- **Presets**: a complete chessboard in one go (about twenty, including Forest, Cut Stone, Terracotta, Blue and White, Glacier, Redstone…). If you then change a colour yourself, the button says **Custom**.
-- **White pieces**, **black pieces** and **board**, each on its own: any material on either side, red against blue if you like. Choosing the white pieces suggests their opposite colour for the black ones; you can change it. Two colours that look too alike are greyed out ("Too close to…"): you couldn't tell them apart on the board.
-- **Ornaments**: crowns, embroidery and gears, either **their own** (tone on tone; the material's metal in the Clockwork style), **gilded**, or **crossed** (in the colour of the opposite side). Gilded and crossed are earned (§7). Crossed only if each side keeps its usual matching colour; otherwise the choice is refused.
+- **Presets**: a complete chessboard in one go (including Forest, Cut Stone, Terracotta, Porcelain, Piano…). If you then change a colour yourself, the button says **Custom**.
+- **White pieces**, **black pieces** and **board**, each on its own: any material on either side, red against blue if you like. Two colours that look too alike are greyed out ("Too close to…"): you couldn't tell them apart on the board.
+- **Choose the white pieces first.** The black pieces then take the colour that goes with them (deepslate for diorite, for example), and the lectern tells you so. For other black pieces, choose **Black pieces** afterwards: choosing the black pieces leaves the white ones alone.
+- **Board**: choose the light square, then the dark square.
+- **Ornaments**: crowns and embroidery, **their own** (tone on tone).
 
-**Style**: the shape of the pieces. **Tournament** (the classic pieces), **Living Army** (armoured stone soldiers), **Clockwork** (geared automatons) and **Ancient Temple** (weathered temple statues, including a pegasus). At first only Tournament is open: the others are earned (§7).
+In **Look**, **Style**: the shape of the pieces. **Tournament** (the classic pieces) and **Living Army** (armoured stone soldiers). At first only Tournament is open: Living Army is earned (§7).
 
-**Window style**: the look of your lectern windows. **Walnut and gold** from the start; **Checkers and ebony** and **Marble and gold** are earned (§7). Each player has their own.
+**Christmas**: two complete armies instead of stone pieces. White is the Christmas side (Santa, Mrs Claus, a reindeer, a nutcracker soldier, a Christmas tree, elves), Black is the Frost King's winter. It opens when you defeat the Frost King in our add-on [Pining for Christmas](https://www.curseforge.com/minecraft-bedrock/addons/pining-for-christmas). Its pieces keep their own colours: only the board is chosen.
+
+**Window style**: the look of your lectern windows. **Walnut and gold**. Each player has their own.
 
 While the board is asleep, changing the style also changes the pieces already placed.
 
@@ -98,27 +130,16 @@ Your hotbar items wait in the empty slots of your inventory. When you leave the 
 
 At the lectern, **Achievements**: the ones you've earned, and the others, greyed out, with what you need to do. An earned achievement is announced to every player nearby. Games count against the bot or another player, not on your own against yourself; moves (castling, promotion…) always count. A game resigned before each side has played 10 moves counts for no one.
 
-Open from the start: the **Tournament** style, **their own** ornaments, the **Walnut and gold** window style and the materials birch, dark oak, diorite, deepslate, sandstone and bricks.
+Open from the start: the **Tournament** style, the **Walnut and gold** window style and the materials birch, dark oak, diorite, andesite, deepslate and bricks.
 
 | Achievement | How to earn it | Unlocks |
 |---|---|---|
 | First Game | Finish a game | Calcite, tuff |
 | First Win | Win a game | **Living Army** style |
 | Safe and Sound | Castle | Ivory, blackstone |
-| Promoted | Promote a pawn | Andesite, red sandstone |
+| Promoted | Promote a pawn | Sandstone, red sandstone |
 | En Passant | Capture a pawn en passant | Quartz, lapis lazuli |
 | First Steps | Beat the Beginner bot | Amethyst |
 | Minor Piece, Major Blow | Checkmate with a knight or a bishop | Cherry, warped |
-| Getting Serious | Beat the Intermediate bot | **Clockwork** style |
-| Her Majesty Safe | Win without losing your queen | Crimson |
-| Streak | Beat the Intermediate bot 3 times in a row | Copper, oxidized copper |
 | Grandmaster | Beat the Strong bot | — (for the glory) |
-| Regular | Finish 10 games | Snow, blue ice |
-| Veteran | Win 10 games | **Ancient Temple** style |
-| Lightning | Checkmate in under 20 moves | Smooth stone, redstone |
-| Coronation | Promote two pawns in the same game | **Gilded** ornaments |
-| Royal fork | Attack the king and queen with one knight move | **Crossed** ornaments |
-| Comeback | Win after being at least 3 points behind (pawn 1, knight or bishop 3, rook 5, queen 9) | **Checkers and ebony** window style |
-| Clean sweep | Win leaving only the enemy king | **Marble and gold** window style |
-| Rainbow | Finish games having played, over time, with pieces of every colour | — (for the collection) |
-| Every Ground | Finish games having played, over time, on a board of every colour | — (for the collection) |
+| Frost King Slayer | Defeat the Frost King in Pining for Christmas | **Christmas** style |

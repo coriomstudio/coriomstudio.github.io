@@ -10,7 +10,7 @@ alternate: /en/pining-for-christmas/
 > L'add-on de Noël de Coriom Studio, publié en anglais sous le nom *Pining for Christmas*.
 > Tout ce qu'il contient, comment l'obtenir en survie et comment s'en servir : la saison et la neige, les sapins, le calendrier de l'Avent, les cadeaux, le Père Noël, les créatures, les compagnons, les deux boss, les objets et toutes les recettes.
 
-**Version décrite** : 1.20.26 — guide mis à jour le 18 décembre 2026
+**Version décrite** : 1.20.37 — guide mis à jour le 24 décembre 2026
 
 ---
 
@@ -149,7 +149,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
   - une boule à neige et des friandises ;
   - un traîneau ;
   - un pull de Noël, son bonnet assorti et des friandises ;
-  - une surprise : 5 diamants, le Disque de l'Étoile, un panier ou un œuf de renne.
+  - une surprise : un bloc de diamant, le Disque de l'Étoile avec des friandises, un panier très garni (friandises, papillotes gelées et un cristal de givre éternel pour tes compagnons) ou l'œuf du **renne de la nuit étoilée**.
 - La lettre s'ouvre comme une **carte de vœux**, avec du houx et une étoile dorée. Une fois validée, elle devient la **Lettre au Père Noël cachetée**.
 
 ### L'envoyer
@@ -159,7 +159,9 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
 
 ### Le passage du Père Noël
 
-- Il passe la **première nuit de jeu du 24 décembre**, ou dès minuit le 25. Un joueur absent le voit passer à sa première venue, jusqu'au 6 janvier.
+- Il passe la nuit du 24 au 25 décembre : à la **première nuit de jeu à partir de 18 h le 24**, ou dès minuit le 25. Un joueur absent le voit passer à sa première venue, jusqu'au 6 janvier.
+- Cette heure est celle du fuseau réglé par un opérateur (§18). Sans réglage, il passe à partir de 22 h UTC le 24 : 23 h à Paris, 17 h à New York, 14 h à Los Angeles.
+- S'il était passé trop tôt dans la journée du 24 avec une version plus ancienne, il repasse une fois le soir. Le cadeau déjà déposé reste le tien ; il n'en laisse pas un deuxième.
 - Son traîneau tiré par six rennes vole au-dessus de toi pendant 24 secondes. Les joueurs proches les uns des autres partagent le même traîneau.
 - Il dépose ton cadeau, par ordre de préférence :
   1. sous **ton sapin**, celui qui porte ton Étoile de Noël ;
@@ -219,7 +221,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
 - Il apparaît la nuit, comme un zombie, et brûle au soleil. Il porte un pull de Noël et un bonnet au hasard.
 - **Il pille les sapins** : il vise le sapin décoré le plus proche, arrache une décoration au hasard ou prend un cadeau posé, puis s'enfuit avec, en évitant les joueurs. Il ne vole que lorsqu'un joueur est dans les parages.
 - **Les portes** : il gratte une porte en bois pendant 40 secondes, puis la force. Les portes en fer et en cuivre lui résistent.
-- **Le combattre** : les boules de neige le blessent, donc des golems de neige défendent bien un sapin. Le tuer rend ce qu'il porte, et un cadeau volé reste fermé. Rien n'est perdu : s'il s'échappe, Grelot rapporte le lendemain (un vrai jour, pas un jour du jeu) le paquet à sa place au pied du sapin, la décoration sur le sapin ; à défaut, dans la chaussette, près du lit ou à tes pieds.
+- **Le combattre** : les boules de neige le blessent, donc des golems de neige défendent bien un sapin. Si tu le tues, il lâche ce qu'il porte, et un cadeau volé reste fermé. Rien n'est perdu : s'il s'échappe ou meurt autrement (golem, compagnon, soleil), Grelot rapporte le lendemain (un vrai jour, pas un jour du jeu) le paquet à sa place au pied du sapin, la décoration sur le sapin ; à défaut, dans la chaussette, près du lit ou à tes pieds.
 - **Butin** : 1 à 3 papillotes, et 5 % de chances d'avoir le pull ou le bonnet qu'il porte.
 
 ### Les Givrelins
@@ -273,6 +275,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
 
 - Paisible, un brin de houx au front, il vit en troupeaux de 2 à 4 dans les biomes gelés et les taïgas froides. Il piaffe de temps en temps, et quand on l'apprivoise, le selle ou l'attelle.
 - **L'apprivoiser** : avec des **pommes**, une chance sur 3 par pomme. Il se mène en laisse.
+- **Le renne de la nuit étoilée** : bleu nuit semé d'étoiles d'or, bois et collier dorés. On ne le trouve jamais dans la nature : son œuf vient de la surprise de la lettre au Père Noël. Il naît déjà apprivoisé par celui qui pose l'œuf.
 - **Le monter** : tape un renne apprivoisé avec une **selle** du jeu (bouton « Seller »), puis monte dessus. Il se dirige comme un cheval et franchit une marche d'un bloc. Pour descendre, accroupis-toi. Des **cisailles** lui retirent la selle.
 - **Butin** : 0 à 2 cuirs, et sa selle s'il en portait une.
 
@@ -310,7 +313,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
   - sinon « Jouer » : une bataille de boules de neige sans dégâts, une boule de neige à te rapporter, ou un mini bonhomme de neige posé sur la neige.
 - **Ses pouvoirs** :
   - il lance des boules de neige sur les monstres et les ralentit ; au chaud (désert, savane, badlands, Nether), il est moins fort ;
-  - **son armée de soldats de neige** : quand un monstre approche ou que vous êtes blessés, il fait sortir du sol 3 soldats de neige qui bombardent le monstre pendant 10 secondes. Les monstres les ignorent et rien ne les blesse ;
+  - **son armée de soldats de neige** : quand un monstre approche à sa vue ou qu'un monstre vous blesse, il fait sortir du sol 3 soldats de neige qui bombardent le monstre pendant 10 secondes. Les monstres les ignorent et rien ne les blesse ;
   - il rapporte les boules de neige que tu lances, éternue des flocons et pose parfois un **mini bonhomme de neige** ;
   - il flaire les zombies voleurs et les antres de yéti, et grogne dans leur direction.
 - **Son nom** : *Petit yéti* au-dessus de ses cœurs, tant que tu ne lui en donnes pas un avec une étiquette.
@@ -387,7 +390,7 @@ Avec l'add-on Coriom Companions, le petit yéti et la mini liche rejoignent le *
 ### Phase 3 : la liche et son cœur
 
 - Sans armure, il montre son vrai visage : une liche, dont le **cœur bat dans une cage de côtes**. Côtes fermées, rien ne la blesse.
-- **Son souffle** : elle s'arrête, grogne, un anneau de givre se forme devant sa bouche et un cône bleu se dessine au sol. **Sors du cône** : son souffle fait des dégâts et ralentit fort.
+- **Son souffle** : elle s'arrête, grogne, un anneau de givre se forme devant sa bouche et un cône bleu se dessine au sol. **Sors du cône** : son souffle fait des dégâts et ralentit fort. Ne compte pas sur ton bouclier : si tu restes en garde dans le cône, la glace te prend et le givre bloque ton bouclier un moment. Tes amis peuvent casser la glace pour te libérer.
 - **Juste après**, sa cage s'ouvre quelques secondes : frappe **son cœur**, de face, ou tire-lui une flèche dedans.
 - Les renforts continuent d'arriver.
 - **Éclats de chaleur** : un Givrelin ou une boule de neige vivante tué pendant le combat laisse parfois un éclat de chaleur. Ramasse-le pour regagner de la vie.
@@ -415,7 +418,8 @@ Avec l'add-on Coriom Companions, le petit yéti et la mini liche rejoignent le *
 ### La revanche et le mode difficile
 
 - **4 Morceaux de cœur de givre** à l'établi refont un Cœur de givre. Les morceaux ne se trouvent qu'après la première victoire de la saison : dans le cadeau de Grelot, sur certains Givrelins et petites boules de neige vivantes, plus rarement sur les esprits de neige, ou chez Gourmand. Ils fondent hors saison (du 7 janvier au 30 novembre) ; le cœur, lui, ne fond jamais.
-- **Après une première victoire dans l'hiver**, chaque revanche se joue en **mode difficile** :
+- **Après une première victoire dans l'hiver**, sur ce monde, poser un Cœur de givre ouvre une fenêtre : **Normal** ou **Difficile**. Le combat commence quand tu choisis. Ferme la fenêtre : rien ne se passe et tu gardes ton cœur. Avant cette victoire, le combat est toujours en mode normal.
+- En **mode difficile** :
   - il a une fois et demie plus de vie, ses pics visent deux joueurs et son souffle aveugle ;
   - **phase 1** : les esprits sont plus nombreux et plus rapides, et une lanterne allumée finit par se couvrir de givre. Quand elle craque, ravive-la avec du feu ;
   - **phase 2, le pavois de givre** : de face, il arrête tous les coups, même près d'une lanterne, et ralentit qui le frappe au corps à corps. Frappe-le de côté ou de dos. Le feu passe quand même : un joueur garde son attention avec la torche de combat pendant que les autres le contournent ;
@@ -663,7 +667,7 @@ I = glace compactée
 N G N
 N N N
 ```
-N = bloc de neige · G = glace compactée
+N = bloc de neige · G = glace compactée ou briques de neige
 
 **Couchage de neige** (1)
 ```
@@ -727,14 +731,14 @@ N = bloc de neige · L = laine blanche
 **Pour les opérateurs** (sans activer les triches) :
 - `/coriom_christmas:server_messages chat|screen|both` : l'affichage des messages par défaut du serveur.
 - `/coriom_christmas:date` : affiche la date du calendrier. Avec une date (`AAAA-MM-JJ`), la fige pour un essai ; `nightly` la fait avancer d'un jour à chaque nuit ; `real` revient à la vraie date ; `"utc-5"` (ou un autre décalage, entre guillemets dès qu'il a un signe : `"utc+1"`, `"utc+5:30"` ; sans signe, `utc1` vaut +1) règle l'heure du calendrier ; `server` revient à l'heure du serveur, l'heure UTC.
-- `/coriom_christmas:meteo neige|tempete|stop` : lance une chute de neige ou une tempête, ou l'arrête.
-- `/coriom_christmas:cadeaux` : liste les cadeaux jamais ouverts et où on les sait ; avec un numéro, remet ce paquet en main. Le premier paquet ouvert vide l'autre : aucun objet en double.
-- `/coriom_christmas:gourmand` : fait venir Gourmand tout de suite, pour 5 minutes.
-- `/coriom_christmas:fouettard` : fait venir le Père Fouettard tout de suite, sans lettre.
-- `/coriom_christmas:roi_givre [1|2|3]` : lance un combat contre le Roi Givre tout de suite, éventuellement à la phase donnée.
-- `/coriom_christmas:roi_givre_vies [1-9|0]` : nombre de vies par joueur pour les prochains combats (`0` revient au réglage normal).
-- `/coriom_christmas:roi_givre_difficile arme|desarme|etat` : `arme` : le prochain Cœur de givre posé lance un combat en mode difficile ; `desarme` annule ; `etat` dit où on en est.
-- `/coriom_christmas:reinit gourmand|calendrier|tout|objets` : efface la mémoire de la saison (Gourmand, calendrier, ou tout). `objets` retire les blocs et créatures de Noël posés autour des joueurs, sans rien rendre.
+- `/coriom_christmas:snowfall snow|storm|stop` : lance une chute de neige ou une tempête, ou l'arrête.
+- `/coriom_christmas:gifts` : liste les cadeaux jamais ouverts et où on les sait ; avec un numéro, remet ce paquet en main. Le premier paquet ouvert vide l'autre : aucun objet en double.
+- `/coriom_christmas:nibbles` : fait venir Gourmand tout de suite, pour 5 minutes.
+- `/coriom_christmas:pere_fouettard` : fait venir le Père Fouettard tout de suite, sans lettre.
+- `/coriom_christmas:frost_king [1|2|3] [normal|hard]` : lance un combat contre le Roi Givre tout de suite, éventuellement à la phase et dans le mode donnés (`1 hard` : en difficile depuis le début ; sans mode, normal).
+- `/coriom_christmas:frost_king_lives [1-9|0]` : nombre de vies par joueur pour les prochains combats (`0` revient au réglage normal).
+- `/coriom_christmas:frost_king_hard arm|disarm|status`  : `arm` : le prochain Cœur de givre posé lance un combat en mode difficile, sans fenêtre ; `disarm` annule ; `status` dit où on en est.
+- `/coriom_christmas:reset nibbles|calendar|all|items`  : efface la mémoire de la saison (Gourmand, calendrier, ou tout). `items` retire les blocs et créatures de Noël posés autour des joueurs, sans rien rendre.
 
 ---
 
