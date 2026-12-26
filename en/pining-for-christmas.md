@@ -10,7 +10,7 @@ alternate: /fr/pining-for-christmas/
 > The Christmas add-on by Coriom Studio, known in French as *Noël, ça sent le sapin*.
 > Everything it contains, how to get it in survival and how to use it: the season and the snow, trees, the Advent Calendar, gifts, Santa, creatures, companions, the two bosses, items and every recipe.
 
-**Version covered**: 1.20.37 — guide updated on December 24, 2026
+**Version covered**: 1.20.37 — guide updated on December 26, 2026
 
 ---
 
@@ -335,7 +335,7 @@ From December 8, at most twice per player per season, Rummage may pop up near a 
 
 ### Stay or follow
 
-With the Coriom Companions add-on, the Baby Yeti and the Mini Lich join the **Companion Journal**, where you tell them to stay or follow; it shows the Mini Lich's two elements (§17).
+With the Coriom Companions add-on, the Baby Yeti and the Mini Lich join the **Petdex**, where you tell them to stay or follow; it shows the Mini Lich's two elements (§17).
 
 ## 10. Père Fouettard (December 6)
 
@@ -385,6 +385,7 @@ With the Coriom Companions add-on, the Baby Yeti and the Mini Lich join the **Co
   - **axe blow** on the player he targets: heavy damage and slowness; sometimes, that player is trapped in ice for a second, and the others can break it to free them sooner;
   - **spinning axe**: a short warning, then two hits all around him;
   - **ice spikes**: cracks and a ring of blue flames mark the spot, preferably under a player other than the one he targets. Get out of the ring.
+- **Your shield**: sneaking and facing him, a shield or the Frost Pavise blocks the axe blow and the spinning axe, but not the ice spikes.
 - **Taunting him**: he always targets the closest player. Hit him with the Battle Torch or a flaming arrow to make him target you instead.
 
 ### Phase 3: the lich and its heart
@@ -718,7 +719,7 @@ N = snow block · L = white wool
   - a letter from Saint Nicholas announces Père Fouettard;
   - send your gifts by parcel.
 - **Coriom Companions**:
-  - the Baby Yeti and the Mini Lich join your Companion Journal, where you tell them to stay or follow;
+  - the Baby Yeti and the Mini Lich join your Petdex, where you tell them to stay or follow;
   - the **Igloo** becomes their kennel: place up to 4 Snow Beds around it. A companion set to rest sleeps there at night and plays around it during the day.
 - Without these add-ons, everything else works: Santa's reply arrives in your stocking, and the Igloo and Snow Beds are just decorations.
 

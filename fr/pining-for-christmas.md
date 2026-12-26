@@ -10,7 +10,7 @@ alternate: /en/pining-for-christmas/
 > L'add-on de Noël de Coriom Studio, publié en anglais sous le nom *Pining for Christmas*.
 > Tout ce qu'il contient, comment l'obtenir en survie et comment s'en servir : la saison et la neige, les sapins, le calendrier de l'Avent, les cadeaux, le Père Noël, les créatures, les compagnons, les deux boss, les objets et toutes les recettes.
 
-**Version décrite** : 1.20.37 — guide mis à jour le 24 décembre 2026
+**Version décrite** : 1.20.37 — guide mis à jour le 26 décembre 2026
 
 ---
 
@@ -335,7 +335,7 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
 
 ### Rester ou suivre
 
-Avec l'add-on Coriom Companions, le petit yéti et la mini liche rejoignent le **carnet des compagnons**, où tu leur dis de rester ou de suivre ; il montre les deux éléments de la mini liche (§17).
+Avec l'add-on Coriom Companions, le petit yéti et la mini liche rejoignent le **Petdex**, où tu leur dis de rester ou de suivre ; il montre les deux éléments de la mini liche (§17).
 
 ## 10. Le Père Fouettard (6 décembre)
 
@@ -385,6 +385,7 @@ Avec l'add-on Coriom Companions, le petit yéti et la mini liche rejoignent le *
   - **coup de hache** sur le joueur qu'il vise : gros dégâts et lenteur ; parfois, ce joueur est pris une seconde dans la glace, et les autres peuvent la casser pour le libérer plus tôt ;
   - **hache tournoyante** : un court signal, puis deux coups tout autour de lui ;
   - **pics de glace** : des fissures et un cercle de flammes bleues annoncent l'endroit, de préférence sous un autre joueur que celui qu'il vise. Sors du cercle.
+- **Le bouclier** : accroupi face à lui, un bouclier ou le pavois de givre pare le coup de hache et la hache tournoyante, pas les pics de glace.
 - **Le provoquer** : il vise toujours le joueur le plus proche. Frappe-le avec la torche de combat ou touche-le d'une flèche enflammée pour qu'il te vise à la place.
 
 ### Phase 3 : la liche et son cœur
@@ -718,7 +719,7 @@ N = bloc de neige · L = laine blanche
   - une lettre de Saint-Nicolas annonce le Père Fouettard ;
   - envoie tes cadeaux par colis.
 - **Coriom Companions** :
-  - le petit yéti et la mini liche rejoignent ton carnet des compagnons, où tu leur dis de rester ou de suivre ;
+  - le petit yéti et la mini liche rejoignent ton Petdex, où tu leur dis de rester ou de suivre ;
   - l'**Igloo** devient leur niche : pose autour jusqu'à 4 couchages de neige. Un compagnon mis au repos y dort la nuit et joue autour le jour.
 - Sans ces add-ons, tout le reste fonctionne : la réponse du Père Noël arrive dans la chaussette, et l'igloo et les couchages sont du décor.
 
