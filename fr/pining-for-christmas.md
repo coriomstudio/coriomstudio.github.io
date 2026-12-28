@@ -10,7 +10,7 @@ alternate: /en/pining-for-christmas/
 > L'add-on de Noël de Coriom Studio, publié en anglais sous le nom *Pining for Christmas*.
 > Tout ce qu'il contient, comment l'obtenir en survie et comment s'en servir : la saison et la neige, les sapins, le calendrier de l'Avent, les cadeaux, le Père Noël, les créatures, les compagnons, les deux boss, les objets et toutes les recettes.
 
-**Version décrite** : 1.20.37 — guide mis à jour le 26 décembre 2026
+**Version décrite** : 1.20.41 — guide mis à jour le 28 décembre 2026
 
 ---
 
@@ -20,7 +20,7 @@ alternate: /en/pining-for-christmas/
 - **Langues** : tout l'add-on est en français et en anglais, selon la langue de chaque joueur.
 - **La saison de Noël** va du **1er décembre au 6 janvier**, d'après la vraie date. Les zombies à bonnet, la musique des sapins et les visites de Gourmand n'ont lieu que pendant la saison. L'hiver du Roi Givre commence un peu plus tôt, le 23 novembre, et finit le 7 janvier (§2). Les blocs, les objets et les recettes, eux, marchent toute l'année.
 - **L'heure du calendrier** est l'heure universelle (UTC) : sans réglage, la case du jour s'ouvre à 1 h du matin en France et la veille au soir en Amérique. Un opérateur règle le fuseau une fois, par exemple `/coriom_christmas:date "utc+1"`, avec les guillemets (§18).
-- **Les messages** de l'add-on s'affichent dans le chat, à l'écran ou les deux (par défaut). Chaque joueur choisit avec `/coriom_christmas:messages chat|screen|both|server` (`server` suit le choix du serveur).
+- **Les messages** de l'add-on s'affichent dans le chat, à l'écran ou les deux (par défaut). Chaque joueur choisit avec `/coriom_christmas:messages chat|screen|both|server` (`server` suit le choix du serveur). Pendant le combat du Roi Givre, l'emplacement est le même pour tous : les attaques, les lanternes et les vies à l'écran ; le début du combat, les indices de Grelot, la victoire ou la défaite et le butin dans le chat.
 - **La musique** du jeu doit être activée dans les options pour entendre la musique des sapins, des boss et de Gourmand.
 
 ## 2. L'hiver et la neige
@@ -172,6 +172,14 @@ Trois façons d'offrir : sous un sapin, dans la chaussette du destinataire, ou p
   Ici, un sapin décoré porte au moins une boîte de boules, la guirlande et une étoile. Sans aucun de ces endroits, il repart sans rien laisser.
 - Sans lettre cachetée, tu reçois quand même un petit cadeau surprise.
 - **Revoir le passage** : du 25 décembre au 6 janvier, `/coriom_christmas:santa` fait repasser le traîneau au-dessus de toi, sans cadeau, au plus une fois par minute. Tous les joueurs peuvent l'utiliser.
+
+### Le Nouvel An
+
+- Le **31 décembre**, le chat annonce minuit à 23 h 50, 23 h 55 et 23 h 59, puis compte les dix dernières secondes. Sors à ciel ouvert et lève les yeux.
+- **À minuit**, un feu d'artifice éclate devant toi pendant près d'une minute : boules, flocons, étoiles, saules dorés, et la nouvelle année écrite en lumière dans le bouquet final. Les joueurs proches les uns des autres voient le même. Il ne blesse personne et n'abîme rien.
+- C'est un moment à ne pas manquer : le feu d'artifice ne se rejoue pas pour ceux qui n'étaient pas là.
+- **Les vœux** : un lutin te souhaite la bonne année dans le chat après le bouquet. Avec Coriom Mail, chaque joueur reçoit aussi une carte de vœux le 1er janvier, ou à sa première venue jusqu'au 6. C'est Grelot qui t'écrit si le Roi Givre a été vaincu cet hiver, sinon Gourmand.
+- Minuit est celui du fuseau réglé par un opérateur (§18). Sans réglage, c'est minuit UTC : 1 h du matin en France.
 
 ## 7. Gourmand, le lutin marchand
 
@@ -422,9 +430,9 @@ Avec l'add-on Coriom Companions, le petit yéti et la mini liche rejoignent le *
 - **Après une première victoire dans l'hiver**, sur ce monde, poser un Cœur de givre ouvre une fenêtre : **Normal** ou **Difficile**. Le combat commence quand tu choisis. Ferme la fenêtre : rien ne se passe et tu gardes ton cœur. Avant cette victoire, le combat est toujours en mode normal.
 - En **mode difficile** :
   - il a une fois et demie plus de vie, ses pics visent deux joueurs et son souffle aveugle ;
-  - **phase 1** : les esprits sont plus nombreux et plus rapides, et une lanterne allumée finit par se couvrir de givre. Quand elle craque, ravive-la avec du feu ;
+  - **phase 1** : les esprits sont plus nombreux et plus rapides, et une lanterne allumée finit par se couvrir de givre, plus tard si vous êtes trois ou moins. Quand elle craque, ravive-la avec du feu ;
   - **phase 2, le pavois de givre** : de face, il arrête tous les coups, même près d'une lanterne, et ralentit qui le frappe au corps à corps. Frappe-le de côté ou de dos. Le feu passe quand même : un joueur garde son attention avec la torche de combat pendant que les autres le contournent ;
-  - **phase 3, la grotte s'effondre** : 4 secondes après l'apparition de la liche, Grelot crie « La grotte ne tiendra pas ! » et il reste **60 secondes**. Des stalactites tombent sur les joueurs (leur ombre grandit au sol avant), et le bord du sol s'écroule à mi-temps : éloigne-toi des murs. Tomber dans le vide coûte une vie. Au bout des 60 secondes, c'est la défaite.
+  - **phase 3, la grotte s'effondre** : quand il ne reste à la liche que la moitié de sa vie de départ dans cette phase, Grelot crie « La grotte ne tiendra pas ! » et il reste **2 minutes 30**. Des stalactites tombent sur les joueurs (leur ombre grandit au sol avant). Au bout d'une minute, puis de 1 minute 30, le bord du sol s'écroule : il craque et luit pendant 6 secondes avant, éloigne-toi des murs. Tomber dans le vide coûte une vie. À la fin des 2 minutes 30, c'est la défaite. Après un coup, la liche ne sent presque pas ceux qui suivent dans la demi-seconde : au cœur, l'arme la plus forte compte plus que le nombre.
 
 ## 12. Le décor
 
@@ -465,7 +473,7 @@ La papillote, la papillote gelée, le pain d'épices et le chocolat chaud se man
 
 ### Les vêtements de Noël
 
-Ils se portent pour le plaisir, sans protéger : **6 pulls de Noël** (au sapin, au renne, aux flocons, au bonhomme de neige, au pain d'épices, au paquet cadeau), **6 bonnets** (de Noël, de lutin, à flocons, rayé, renne, bleu ciel) et **5 écharpes** (rayée rouge et blanc, rayée vert et rouge, rayée bleu et blanc, multicolore, écossaise). On les trouve chez Gourmand ; les pulls et les bonnets aussi sur les zombies à bonnet et dans la lettre au Père Noël.
+Ils se portent pour le plaisir, sans protéger : **6 pulls de Noël** (au sapin, au renne, aux flocons, au bonhomme de neige, au pain d'épices, au paquet cadeau), **6 bonnets** (de Noël, de lutin, à flocons, rayé, renne, bleu ciel) et **6 écharpes** (rayée rouge et blanc, rayée vert et rouge, rayée bleu et blanc, multicolore, écossaise, de lutin). On les trouve chez Gourmand ; les pulls et les bonnets aussi sur les zombies à bonnet et dans la lettre au Père Noël.
 
 ### Les trésors du Roi Givre
 
@@ -715,7 +723,7 @@ N = bloc de neige · L = laine blanche
 
 - **Coriom Mail** :
   - poste ta lettre au Père Noël dans une boîte aux lettres, et reçois sa réponse par la poste ;
-  - reçois une lettre du Père Noël au début de la saison, puis une lettre de remerciement après Noël ; à partir de Coriom Mail 1.9.0, elles s'ouvrent en carte de vœux ;
+  - reçois une lettre du Père Noël au début de la saison, puis une lettre de remerciement après Noël et une carte de vœux le 1er janvier ; à partir de Coriom Mail 1.9.0, elles s'ouvrent en carte de vœux ;
   - une lettre de Saint-Nicolas annonce le Père Fouettard ;
   - envoie tes cadeaux par colis.
 - **Coriom Companions** :
@@ -734,6 +742,7 @@ N = bloc de neige · L = laine blanche
 - `/coriom_christmas:date` : affiche la date du calendrier. Avec une date (`AAAA-MM-JJ`), la fige pour un essai ; `nightly` la fait avancer d'un jour à chaque nuit ; `real` revient à la vraie date ; `"utc-5"` (ou un autre décalage, entre guillemets dès qu'il a un signe : `"utc+1"`, `"utc+5:30"` ; sans signe, `utc1` vaut +1) règle l'heure du calendrier ; `server` revient à l'heure du serveur, l'heure UTC.
 - `/coriom_christmas:snowfall snow|storm|stop` : lance une chute de neige ou une tempête, ou l'arrête.
 - `/coriom_christmas:gifts` : liste les cadeaux jamais ouverts et où on les sait ; avec un numéro, remet ce paquet en main. Le premier paquet ouvert vide l'autre : aucun objet en double.
+- `/coriom_christmas:new_year` : joue tout de suite, pour tous les joueurs, les dix dernières secondes de l'année et le feu d'artifice.
 - `/coriom_christmas:nibbles` : fait venir Gourmand tout de suite, pour 5 minutes.
 - `/coriom_christmas:pere_fouettard` : fait venir le Père Fouettard tout de suite, sans lettre.
 - `/coriom_christmas:frost_king [1|2|3] [normal|hard]` : lance un combat contre le Roi Givre tout de suite, éventuellement à la phase et dans le mode donnés (`1 hard` : en difficile depuis le début ; sans mode, normal).

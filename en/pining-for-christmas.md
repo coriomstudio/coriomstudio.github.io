@@ -10,7 +10,7 @@ alternate: /fr/pining-for-christmas/
 > The Christmas add-on by Coriom Studio, known in French as *Noël, ça sent le sapin*.
 > Everything it contains, how to get it in survival and how to use it: the season and the snow, trees, the Advent Calendar, gifts, Santa, creatures, companions, the two bosses, items and every recipe.
 
-**Version covered**: 1.20.37 — guide updated on December 26, 2026
+**Version covered**: 1.20.41 — guide updated on December 28, 2026
 
 ---
 
@@ -20,7 +20,7 @@ alternate: /fr/pining-for-christmas/
 - **Languages**: the whole add-on is in English and French, following each player's language.
 - **The Christmas season** runs from **December 1 to January 6**, following the real date. Beanie Zombies, tree music and Nibbles' visits only happen during the season. The Frost King's winter starts a little earlier, on November 23, and ends on January 7 (§2). Blocks, items and recipes work all year round.
 - **The calendar's clock** is universal time (UTC): by default, the day's box opens at 1 a.m. in France and the evening before in America. An operator sets the time zone once, for example `/coriom_christmas:date "utc+1"`, quotes included (§18).
-- **Add-on messages** show in the chat, on screen, or both (the default). Each player chooses with `/coriom_christmas:messages chat|screen|both|server` (`server` follows the server's choice).
+- **Add-on messages** show in the chat, on screen, or both (the default). Each player chooses with `/coriom_christmas:messages chat|screen|both|server` (`server` follows the server's choice). During the Frost King fight, the place is the same for everyone: attacks, lanterns and lives on screen; the start of the fight, Jingle's hints, victory or defeat and the loot in the chat.
 - **Music** must be turned on in the options to hear the tree, boss and Nibbles music.
 
 ## 2. Winter and snow
@@ -172,6 +172,14 @@ Three ways to give: under a tree, in the recipient's stocking, or by parcel with
   Here, a decorated tree has at least one box of baubles, the string of lights and a star. If none of these places exists, he leaves nothing.
 - Without a sealed letter, you still get a small surprise gift.
 - **Watching it again**: from December 25 to January 6, `/coriom_christmas:santa` makes the sleigh fly over you again, without a gift, at most once a minute. All players can use it.
+
+### New Year's Eve
+
+- On **December 31**, the chat announces midnight at 11:50, 11:55 and 11:59 p.m., then counts down the last ten seconds. Step outside under the open sky and look up.
+- **At midnight**, fireworks burst in front of you for almost a minute: balls, snowflakes, stars, golden willows, and the new year written in light in the grand finale. Players close to each other see the same show. It hurts no one and damages nothing.
+- Don't miss it: the fireworks don't play again for players who were away.
+- **Wishes**: an elf wishes you a happy new year in the chat after the finale. With Coriom Mail, every player also gets a greeting card on January 1, or on their first visit until January 6. It comes from Jingle if the Frost King was beaten this winter, otherwise from Nibbles.
+- Midnight follows the time zone set by an operator (§18). If none is set, it is midnight UTC: 7 p.m. in New York, 1 a.m. in Paris.
 
 ## 7. Nibbles, the merchant elf
 
@@ -422,9 +430,9 @@ With the Coriom Companions add-on, the Baby Yeti and the Mini Lich join the **Pe
 - **After a first victory in the winter**, in this world, placing a Frost Heart opens a window: **Normal** or **Hard**. The fight starts when you choose. Close the window: nothing happens and you keep your heart. Before that victory, the fight is always in normal mode.
 - In **hard mode**:
   - he has one and a half times more health, his spikes target two players and his breath blinds;
-  - **phase 1**: spirits are more numerous and faster, and a lit lantern eventually frosts over. When it starts cracking, rekindle it with fire;
+  - **phase 1**: spirits are more numerous and faster, and a lit lantern eventually frosts over, later if there are three of you or fewer. When it starts cracking, rekindle it with fire;
   - **phase 2, the frost pavise**: from the front, he blocks every blow, even near a lantern, and slows down whoever hits him in melee. Strike him from the side or from behind. Fire still gets through: one player keeps his attention with the Battle Torch while the others go around him;
-  - **phase 3, the cave collapses**: 4 seconds after the lich appears, Jingle shouts "The cave won't hold!" and there are **60 seconds** left. Icicles fall on the players (their shadow grows on the ground first), and the edge of the floor caves in halfway through: get away from the walls. Falling into the void costs a life. When the 60 seconds are up, the fight is lost.
+  - **phase 3, the cave collapses**: once the lich has lost half the health she starts this phase with, Jingle shouts "The cave won't hold!" and there are **2 minutes 30** left. Icicles fall on the players (their shadow grows on the ground first). After one minute, then after 1 minute 30, the edge of the floor caves in: it cracks and glows for 6 seconds first, so get away from the walls. Falling into the void costs a life. When the 2 minutes 30 are up, the fight is lost. After a hit, the lich barely feels any other for half a second: on the heart, the strongest weapon matters more than numbers.
 
 ## 12. Decorations
 
@@ -465,7 +473,7 @@ Christmas Candy, Frozen Candy, Gingerbread and Hot Chocolate can be eaten even w
 
 ### Christmas clothes
 
-They're worn for fun and give no protection: **6 Christmas Sweaters** (Christmas Tree, Reindeer, Snowflake, Snowman, Gingerbread, Gift), **6 beanies** (Christmas, Elf, Snowflake, Striped, Reindeer, Sky Blue) and **5 scarves** (Red and White Striped, Green and Red Striped, Blue and White Striped, Rainbow, Tartan). You get them from Nibbles; sweaters and beanies also from Beanie Zombies and through the Letter to Santa.
+They're worn for fun and give no protection: **6 Christmas Sweaters** (Christmas Tree, Reindeer, Snowflake, Snowman, Gingerbread, Gift), **6 beanies** (Christmas, Elf, Snowflake, Striped, Reindeer, Sky Blue) and **6 scarves** (Red and White Striped, Green and Red Striped, Blue and White Striped, Rainbow, Tartan, Elf). You get them from Nibbles; sweaters and beanies also from Beanie Zombies and through the Letter to Santa.
 
 ### The Frost King's treasures
 
@@ -715,7 +723,7 @@ N = snow block · L = white wool
 
 - **Coriom Mail**:
   - post your Letter to Santa in a mailbox, and get his reply by mail;
-  - receive a letter from Santa at the start of the season, then a thank-you letter after Christmas; from Coriom Mail 1.9.0, they open as greeting cards;
+  - receive a letter from Santa at the start of the season, then a thank-you letter after Christmas and a greeting card on January 1; from Coriom Mail 1.9.0, they open as greeting cards;
   - a letter from Saint Nicholas announces Père Fouettard;
   - send your gifts by parcel.
 - **Coriom Companions**:
@@ -734,6 +742,7 @@ N = snow block · L = white wool
 - `/coriom_christmas:date`: shows the calendar date. With a date (`YYYY-MM-DD`), freezes it for testing; `nightly` moves it forward one day each night; `real` goes back to the real date; `"utc-5"` (or another offset, in quotes whenever it has a sign: `"utc+1"`, `"utc+5:30"`; with no sign, `utc1` means +1) sets the calendar's time zone; `server` goes back to the server's clock, which is UTC.
 - `/coriom_christmas:snowfall snow|storm|stop`: starts a snowfall (`snow`) or a storm (`storm`), or stops it.
 - `/coriom_christmas:gifts`: lists the gifts never opened and where they are known to be; with a number, puts that gift back in your hand. The first copy opened empties the other: no item is ever duplicated.
+- `/coriom_christmas:new_year`: plays the last ten seconds of the year and the fireworks right away, for all players.
 - `/coriom_christmas:nibbles`: brings Nibbles right away, for 5 minutes.
 - `/coriom_christmas:pere_fouettard`: brings Père Fouettard right away, without a letter.
 - `/coriom_christmas:frost_king [1|2|3] [normal|hard]`: starts a Frost King fight right away, optionally at the given phase and in the given mode (`1 hard`: hard from the start; without a mode, normal).
