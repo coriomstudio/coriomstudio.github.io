@@ -5,6 +5,7 @@ lang: en
 ---
 <p class="intro">Coriom Studio's Minecraft Bedrock add-ons: everything they contain, how to get it in survival and how to use it.</p>
 <p class="intro" lang="fr">Les add-ons Minecraft Bedrock de Coriom Studio : tout ce qu'ils contiennent, comment l'obtenir en survie et comment s'en servir.</p>
+<p class="support"><a class="button" href="https://ko-fi.com/coriomstudio" lang="en">Support the studio on Ko-fi</a> <a class="button" href="https://ko-fi.com/coriomstudio" lang="fr">Soutenir le studio sur Ko-fi</a></p>
 
 <h2 class="section-title">Already released <span lang="fr">· Déjà publiés</span></h2>
 <section class="cards">
