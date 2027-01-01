@@ -10,7 +10,7 @@ alternate: /en/coriom-mail/
 > L'add-on Courrier de Coriom Studio, publié sous le nom *Coriom Mail*.
 > Ce qu'il faut savoir pour jouer avec : fabriquer et poser sa boîte aux lettres, écrire, poster et lire une lettre, envoyer un colis, faire porter son courrier par Stampy, le pigeon voyageur.
 
-**Version décrite** : 1.10.6 — guide mis à jour le 18 décembre 2026
+**Version décrite** : 1.10.6 — guide mis à jour le 1er janvier 2027
 
 ---
 
@@ -39,7 +39,7 @@ Chaque essence de bois et chaque sorte de briques donne sa propre boîte, à sa 
 
 **Ta première boîte arrive avec une lettre du facteur** : son drapeau se lève dès que tu la poses. Ouvre-la, tout y est expliqué.
 
-**Elle est à toi quand tu la poses.** Tu peux en fabriquer une pour quelqu'un : elle sera à lui quand il la posera chez lui. Seul son propriétaire peut la retirer.
+**Elle est à toi quand tu la poses.** Tu peux en fabriquer une pour quelqu'un : elle sera à lui quand il la posera chez lui. Seul son propriétaire, ou un opérateur, peut la retirer.
 
 **Tu peux en avoir une dans chaque maison.** Ton courrier t'attend dans toutes à la fois : quand le **drapeau rouge est levé**, une lettre est arrivée, et la première boîte que tu ouvres te donne tout.
 
@@ -56,6 +56,8 @@ Chaque essence de bois et chaque sorte de briques donne sa propre boîte, à sa 
 5. Appuie sur **Cacheter la lettre** : ta feuille devient une **Lettre cachetée**.
 
 Sur téléphone, pour fermer le clavier, touche à côté de la case.
+
+Une lettre tient en 1200 caractères (objet et signature : 40, mot d'un colis : 200).
 
 On ne peut écrire qu'aux joueurs qui sont déjà venus dans le monde.
 

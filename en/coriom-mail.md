@@ -10,7 +10,7 @@ alternate: /fr/coriom-mail/
 > The mail add-on by Coriom Studio, known in French as *Courrier*.
 > What you need to know to play with it: craft and place your mailbox, write, post and read a letter, send a parcel, and let Stampy, the carrier pigeon, carry your mail.
 
-**Version covered**: 1.10.6 — guide updated on December 18, 2026
+**Version covered**: 1.10.6 — guide updated on January 1, 2027
 
 ---
 
@@ -39,7 +39,7 @@ Each wood type and each kind of bricks makes its own mailbox, in its own colour.
 
 **Your first mailbox comes with a letter from the Postman**: its flag goes up as soon as you place it. Open it, everything is explained inside.
 
-**It is yours when you place it.** You can craft one for someone else: it becomes theirs when they place it at their home. Only its owner can remove it.
+**It is yours when you place it.** You can craft one for someone else: it becomes theirs when they place it at their home. Only its owner, or an operator, can remove it.
 
 **You can have one at every house.** Your mail waits for you in all of them at once: when the **red flag is up**, a letter has arrived, and the first mailbox you open gives you everything.
 
@@ -56,6 +56,8 @@ Each wood type and each kind of bricks makes its own mailbox, in its own colour.
 5. Press **Seal the letter**: your sheet becomes a **Sealed letter**.
 
 On a phone, to close the keyboard, touch next to the box.
+
+A letter holds 1,200 characters (subject and signature: 40, parcel note: 200).
 
 You can only write to players who have already been in the world.
 
@@ -143,4 +145,4 @@ Sometimes letters arrive that no player wrote: the world's other add-ons are wri
 
 ## 9. In French
 
-On a phone or tablet set to French, Coriom Mail speaks French: the names ("Papier à lettre", "Boîte aux lettres en chêne", "Colis"), the windows, the messages, the Postman's letter. On a device set to any other language, it speaks English. What you write stays as you wrote it. A letter is named in the language of the device of the player who receives it; a book of letters, in the language of the device that copies the letter into it.
+On a device set to French, Coriom Mail speaks French: the names ("Papier à lettre", "Boîte aux lettres en chêne", "Colis"), the windows, the messages, the Postman's letter. On a device set to any other language, it speaks English. What you write stays as you wrote it. A letter is named in the language of the device of the player who receives it; a book of letters, in the language of the device that copies the letter into it.
